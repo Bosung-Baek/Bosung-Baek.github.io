@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-label="512차원 head 하나와 64차원 head 여덟 개의 비교">
+  <rect width="760" height="350" fill="#ffffff"/>
+  <text x="190.0" y="32.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">head 1개</text>
+  <text x="190.0" y="54.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">dₖ = dᵥ = 512</text>
+  <rect x="60.0" y="78.0" width="260.0" height="44.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="190.0" y="105.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">512차원 그대로</text>
+  <path d="M190.0 122.0 L190.0 144.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M190.0 152.0 L194.0 144.0 L186.0 144.0 Z" fill="#6b7280"/>
+  <rect x="100.0" y="154.0" width="180.0" height="52.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="190.0" y="177.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">attention 1번</text>
+  <text x="190.0" y="197.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">가중 평균 1개</text>
+  <path d="M190.0 206.0 L190.0 276.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M190.0 284.0 L194.0 276.0 L186.0 276.0 Z" fill="#6b7280"/>
+  <rect x="60.0" y="286.0" width="260.0" height="30.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="190.0" y="305.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">출력 512</text>
+  <text x="190.0" y="338.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">성격이 다른 관계가 한 평균에 섞인다</text>
+  <path d="M380.0 20.0 L380.0 340.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="570.0" y="32.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">head 8개 (논문 설정)</text>
+  <text x="570.0" y="54.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">dₖ = dᵥ = 512 / 8 = 64</text>
+  <rect x="475.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M488.0 122.0 L488.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M488.0 152.0 L491.0 146.0 L485.0 146.0 Z" fill="#6b7280"/>
+  <rect x="475.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M488.0 206.0 L488.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M488.0 232.0 L491.0 226.0 L485.0 226.0 Z" fill="#6b7280"/>
+  <rect x="506.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M519.0 122.0 L519.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M519.0 152.0 L522.0 146.0 L516.0 146.0 Z" fill="#6b7280"/>
+  <rect x="506.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M519.0 206.0 L519.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M519.0 232.0 L522.0 226.0 L516.0 226.0 Z" fill="#6b7280"/>
+  <rect x="537.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M550.0 122.0 L550.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M550.0 152.0 L553.0 146.0 L547.0 146.0 Z" fill="#6b7280"/>
+  <rect x="537.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M550.0 206.0 L550.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M550.0 232.0 L553.0 226.0 L547.0 226.0 Z" fill="#6b7280"/>
+  <rect x="568.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M581.0 122.0 L581.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M581.0 152.0 L584.0 146.0 L578.0 146.0 Z" fill="#6b7280"/>
+  <rect x="568.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M581.0 206.0 L581.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M581.0 232.0 L584.0 226.0 L578.0 226.0 Z" fill="#6b7280"/>
+  <rect x="599.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M612.0 122.0 L612.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M612.0 152.0 L615.0 146.0 L609.0 146.0 Z" fill="#6b7280"/>
+  <rect x="599.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M612.0 206.0 L612.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M612.0 232.0 L615.0 226.0 L609.0 226.0 Z" fill="#6b7280"/>
+  <rect x="630.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M643.0 122.0 L643.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M643.0 152.0 L646.0 146.0 L640.0 146.0 Z" fill="#6b7280"/>
+  <rect x="630.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M643.0 206.0 L643.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M643.0 232.0 L646.0 226.0 L640.0 226.0 Z" fill="#6b7280"/>
+  <rect x="661.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M674.0 122.0 L674.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M674.0 152.0 L677.0 146.0 L671.0 146.0 Z" fill="#6b7280"/>
+  <rect x="661.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M674.0 206.0 L674.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M674.0 232.0 L677.0 226.0 L671.0 226.0 Z" fill="#6b7280"/>
+  <rect x="692.0" y="78.0" width="26.0" height="44.0" rx="5" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M705.0 122.0 L705.0 146.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M705.0 152.0 L708.0 146.0 L702.0 146.0 Z" fill="#6b7280"/>
+  <rect x="692.0" y="154.0" width="26.0" height="52.0" rx="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M705.0 206.0 L705.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M705.0 232.0 L708.0 226.0 L702.0 226.0 Z" fill="#6b7280"/>
+  <text x="464.0" y="104.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12.5" font-weight="400" text-anchor="end" fill="#444b59">64차원 × 8</text>
+  <text x="464.0" y="176.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12.5" font-weight="400" text-anchor="end" fill="#444b59">attention</text>
+  <text x="464.0" y="194.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12.5" font-weight="400" text-anchor="end" fill="#444b59">8번을 나란히</text>
+  <rect x="475.0" y="234.0" width="243.0" height="30.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="596.5" y="253.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">이어 붙임 (8 × 64 = 512)</text>
+  <path d="M596.0 264.0 L596.0 278.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M596.0 284.0 L599.0 278.0 L593.0 278.0 Z" fill="#6b7280"/>
+  <rect x="475.0" y="286.0" width="243.0" height="30.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="596.5" y="305.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">선형 투영 → 출력 512</text>
+  <text x="570.0" y="338.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">가중 평균 8개 · 전체 연산량은 왼쪽과 비슷하다</text>
+</svg>

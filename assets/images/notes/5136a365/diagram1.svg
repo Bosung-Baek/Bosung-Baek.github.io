@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="RNN과 self-attention에서 첫 위치의 정보가 마지막 위치에 닿는 경로 비교">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="24.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#14161b">RNN</text>
+  <text x="24.0" y="56.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">앞 상태가 나와야 다음 계산</text>
+  <rect x="214.0" y="20.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="250.0" y="45.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">h₁</text>
+  <rect x="214.0" y="104.0" width="72.0" height="36.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="250.0" y="127.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₁</text>
+  <path d="M250.0 104.0 L250.0 70.0" stroke="#c9772b" stroke-width="1.5" fill="none"/>
+  <path d="M250.0 62.0 L246.0 70.0 L254.0 70.0 Z" fill="#c9772b"/>
+  <rect x="319.0" y="20.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="355.0" y="45.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">h₂</text>
+  <rect x="319.0" y="104.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="355.0" y="127.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₂</text>
+  <path d="M355.0 104.0 L355.0 70.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M355.0 62.0 L351.0 70.0 L359.0 70.0 Z" fill="#6b7280"/>
+  <path d="M286.0 40.0 L309.0 40.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M317.0 40.0 L309.0 36.0 L309.0 44.0 Z" fill="#1b46c9"/>
+  <rect x="424.0" y="20.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="460.0" y="45.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">h₃</text>
+  <rect x="424.0" y="104.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="460.0" y="127.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₃</text>
+  <path d="M460.0 104.0 L460.0 70.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M460.0 62.0 L456.0 70.0 L464.0 70.0 Z" fill="#6b7280"/>
+  <path d="M391.0 40.0 L414.0 40.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M422.0 40.0 L414.0 36.0 L414.0 44.0 Z" fill="#1b46c9"/>
+  <rect x="529.0" y="20.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="565.0" y="45.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">h₄</text>
+  <rect x="529.0" y="104.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="565.0" y="127.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₄</text>
+  <path d="M565.0 104.0 L565.0 70.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M565.0 62.0 L561.0 70.0 L569.0 70.0 Z" fill="#6b7280"/>
+  <path d="M496.0 40.0 L519.0 40.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M527.0 40.0 L519.0 36.0 L519.0 44.0 Z" fill="#1b46c9"/>
+  <rect x="634.0" y="20.0" width="72.0" height="40.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="670.0" y="45.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">h₅</text>
+  <rect x="634.0" y="104.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="670.0" y="127.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₅</text>
+  <path d="M670.0 104.0 L670.0 70.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M670.0 62.0 L666.0 70.0 L674.0 70.0 Z" fill="#6b7280"/>
+  <path d="M601.0 40.0 L624.0 40.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M632.0 40.0 L624.0 36.0 L624.0 44.0 Z" fill="#1b46c9"/>
+  <text x="460.0" y="168.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">첫 입력의 정보가 마지막 상태에 닿으려면 네 번을 차례로 거친다 · 순차 연산 O(n), 경로 O(n)</text>
+  <path d="M24.0 192.0 L736.0 192.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="24.0" y="236.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#14161b">Self-attention</text>
+  <text x="24.0" y="258.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">모든 위치를 한꺼번에 계산</text>
+  <rect x="214.0" y="218.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="250.0" y="243.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">z₁</text>
+  <rect x="214.0" y="320.0" width="72.0" height="36.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="250.0" y="343.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₁</text>
+  <rect x="319.0" y="218.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="355.0" y="243.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">z₂</text>
+  <rect x="319.0" y="320.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="355.0" y="343.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₂</text>
+  <rect x="424.0" y="218.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="460.0" y="243.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">z₃</text>
+  <rect x="424.0" y="320.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="460.0" y="343.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₃</text>
+  <rect x="529.0" y="218.0" width="72.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="565.0" y="243.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">z₄</text>
+  <rect x="529.0" y="320.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="565.0" y="343.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₄</text>
+  <rect x="634.0" y="218.0" width="72.0" height="40.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="670.0" y="243.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">z₅</text>
+  <rect x="634.0" y="320.0" width="72.0" height="36.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="670.0" y="343.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">x₅</text>
+  <path d="M250.0 320.0 L642.1 261.2" stroke="#c9772b" stroke-width="2" fill="none"/>
+  <path d="M650.0 260.0 L641.5 257.2 L642.7 265.1 Z" fill="#c9772b"/>
+  <path d="M355.0 320.0 L647.2 261.6" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M655.0 260.0 L646.4 257.6 L647.9 265.5 Z" fill="#1b46c9"/>
+  <path d="M460.0 320.0 L652.3 262.3" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M660.0 260.0 L651.2 258.5 L653.5 266.1 Z" fill="#1b46c9"/>
+  <path d="M565.0 320.0 L658.1 264.1" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M665.0 260.0 L656.1 260.7 L660.2 267.5 Z" fill="#1b46c9"/>
+  <path d="M670.0 320.0 L670.0 268.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M670.0 260.0 L666.0 268.0 L674.0 268.0 Z" fill="#1b46c9"/>
+  <text x="460.0" y="384.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">첫 입력의 정보가 마지막 출력에 한 번에 닿는다 · 순차 연산 O(1), 경로 O(1)</text>
+</svg>

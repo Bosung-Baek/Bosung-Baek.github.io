@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="Scaled dot-product attention의 계산 순서와 행렬 크기">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="380.0" y="28.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">query n개, key·value m개일 때 (self-attention이면 n = m)</text>
+  <rect x="24.0" y="52.0" width="100.0" height="58.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="74.0" y="78.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">Q</text>
+  <text x="74.0" y="98.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">n × dₖ</text>
+  <rect x="24.0" y="132.0" width="100.0" height="58.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="74.0" y="158.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">K</text>
+  <text x="74.0" y="178.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">m × dₖ</text>
+  <rect x="24.0" y="244.0" width="100.0" height="58.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="74.0" y="270.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">V</text>
+  <text x="74.0" y="290.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">m × dᵥ</text>
+  <rect x="170.0" y="92.0" width="104.0" height="58.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="222.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">QKᵀ</text>
+  <text x="222.0" y="138.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">n × m</text>
+  <rect x="296.0" y="92.0" width="104.0" height="58.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="348.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">÷ √dₖ</text>
+  <text x="348.0" y="138.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">n × m</text>
+  <rect x="422.0" y="92.0" width="104.0" height="58.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="474.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">mask</text>
+  <text x="474.0" y="138.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">디코더만</text>
+  <rect x="548.0" y="92.0" width="104.0" height="58.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="600.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">softmax</text>
+  <text x="600.0" y="138.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">행의 합 = 1</text>
+  <path d="M124.0 81.0 L161.2 103.8" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M168.0 108.0 L163.3 100.4 L159.1 107.2 Z" fill="#6b7280"/>
+  <path d="M124.0 161.0 L161.2 138.2" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M168.0 134.0 L159.1 134.8 L163.3 141.6 Z" fill="#6b7280"/>
+  <path d="M274.0 121.0 L286.0 121.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M294.0 121.0 L286.0 117.0 L286.0 125.0 Z" fill="#6b7280"/>
+  <path d="M400.0 121.0 L412.0 121.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M420.0 121.0 L412.0 117.0 L412.0 125.0 Z" fill="#6b7280"/>
+  <path d="M526.0 121.0 L538.0 121.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M546.0 121.0 L538.0 117.0 L538.0 125.0 Z" fill="#6b7280"/>
+  <rect x="548.0" y="244.0" width="104.0" height="58.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="600.0" y="270.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">출력</text>
+  <text x="600.0" y="290.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">n × dᵥ</text>
+  <path d="M600.0 150.0 L600.0 234.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M600.0 242.0 L604.0 234.0 L596.0 234.0 Z" fill="#6b7280"/>
+  <path d="M124.0 273.0 L538.0 273.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M546.0 273.0 L538.0 269.0 L538.0 277.0 Z" fill="#6b7280"/>
+  <text x="348.0" y="76.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">분산을 1로 맞춤</text>
+  <text x="474.0" y="76.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">미래 위치를 −∞로</text>
+  <text x="600.0" y="76.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">가중치</text>
+  <text x="336.0" y="262.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">값 m개를 가중치로 평균</text>
+  <text x="612.0" y="202.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">가중치 × V</text>
+</svg>
