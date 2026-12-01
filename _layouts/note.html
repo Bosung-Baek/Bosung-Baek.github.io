@@ -18,6 +18,7 @@ layout: site
   </div>
   <footer class="reader-foot">
     {% if page.tags.size > 0 %}<ul class="tags" aria-label="주제">{% for tag in page.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>{% endif %}
+    <p class="license">이 글과 직접 그린 도식은 <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko">CC BY-NC 4.0</a>으로 공개합니다. 글쓴이와 이 글의 주소를 밝히면 비영리 목적으로 인용·공유·수정할 수 있습니다. 논문에서 가져온 그림의 저작권은 각 논문의 저자와 출판사에 있으며, 이 조건이 적용되지 않습니다.</p>
     <p class="tools"><button type="button" class="link-button" data-copy-address hidden>글 주소 복사</button><a class="owner" href="{{ '/write/' | relative_url }}?edit={{ page.path | uri_escape }}" rel="nofollow">수정</a><span class="sr-only" data-copy-status role="status"></span></p>
     {% if page.previous or page.next %}
     <nav class="adjacent" aria-label="다른 글">

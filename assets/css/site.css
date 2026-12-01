@@ -164,6 +164,8 @@ main { padding-block: 56px 96px; min-height: 70vh; }
   .outline { order: 2; align-self: start; position: sticky; top: 84px; padding: 0 0 0 18px; border: 0; border-left: 1px solid var(--line); border-radius: 0; background: none; max-height: calc(100vh - 110px); overflow: auto; }
 }
 .reader-foot { max-width: 720px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); }
+.license { margin-top: 16px; font-size: 13.5px; line-height: 1.7; color: var(--ink-3); }
+.license a { color: inherit; }
 .tools { display: flex; gap: 18px; margin-top: 12px; font-size: 14px; }
 .tools a { color: var(--ink-3); }
 .adjacent { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 32px; }

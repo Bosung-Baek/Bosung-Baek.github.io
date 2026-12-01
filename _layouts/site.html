@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% if page.layout == 'note' %}<link rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">{% endif %}
   {% if page.workspace %}<meta name="robots" content="noindex">{% endif %}
   {% if page.use_math or page.workspace %}
     <script src="{{ '/assets/js/notes-math.js' | relative_url }}"></script>
@@ -34,7 +35,7 @@
   <main class="wrap{% if page.workspace %} wide{% endif %}" id="main">{{ content }}</main>
   <footer class="foot">
     <div class="wrap foot-in">
-      <span>© {{ site.time | date: '%Y' }} {{ me.name | escape }}</span>
+      <span>© {{ site.time | date: '%Y' }} {{ me.name | escape }} · Notes: <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></span>
       <nav aria-label="Links">
         {% for link in me.links %}{% if link.url and link.url != '' %}<a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }}</a>{% endif %}{% endfor %}
         <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
