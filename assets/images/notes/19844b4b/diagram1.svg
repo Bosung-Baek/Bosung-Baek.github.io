@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="이미지에서 클래스 점수까지 단계별 텐서 크기">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="24.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">이미지 한 장이 클래스 점수가 되기까지: 단계마다 텐서 크기</text>
+  <text x="24.0" y="52.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">파란 글자는 ViT-B/16에 224×224 RGB 이미지를 넣었을 때의 값 (식에 대입해 계산)</text>
+  <text x="101.0" y="90.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">입력</text>
+  <rect x="21.0" y="100.0" width="160.0" height="62.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="101.0" y="128.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">이미지 x</text>
+  <text x="101.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">H × W × C</text>
+  <text x="101.0" y="182.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">224 × 224 × 3</text>
+  <text x="287.0" y="90.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">P×P로 자르고 펼침</text>
+  <rect x="207.0" y="100.0" width="160.0" height="62.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="287.0" y="128.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">패치 xₚ</text>
+  <text x="287.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">N × (P²·C)</text>
+  <text x="287.0" y="182.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">196 × 768</text>
+  <path d="M184.0 131.0 L196.0 131.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M204.0 131.0 L196.0 127.0 L196.0 135.0 Z" fill="#6b7280"/>
+  <text x="473.0" y="90.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">선형 투영 E</text>
+  <rect x="393.0" y="100.0" width="160.0" height="62.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="473.0" y="128.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">패치 임베딩</text>
+  <text x="473.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">N × D</text>
+  <text x="473.0" y="182.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">196 × 768</text>
+  <path d="M370.0 131.0 L382.0 131.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M390.0 131.0 L382.0 127.0 L382.0 135.0 Z" fill="#6b7280"/>
+  <text x="659.0" y="90.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">[class] + 위치 임베딩</text>
+  <rect x="579.0" y="100.0" width="160.0" height="62.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="659.0" y="128.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">토큰 시퀀스 z₀</text>
+  <text x="659.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">(N+1) × D</text>
+  <text x="659.0" y="182.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">197 × 768</text>
+  <path d="M556.0 131.0 L568.0 131.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M576.0 131.0 L568.0 127.0 L568.0 135.0 Z" fill="#6b7280"/>
+  <text x="101.0" y="252.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">인코더 L층 (MSA + MLP)</text>
+  <rect x="21.0" y="262.0" width="160.0" height="62.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="101.0" y="290.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">인코더 출력</text>
+  <text x="101.0" y="310.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">(N+1) × D</text>
+  <text x="101.0" y="344.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">197 × 768</text>
+  <text x="287.0" y="252.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">0번([class]) 위치만 + LN</text>
+  <rect x="207.0" y="262.0" width="160.0" height="62.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="287.0" y="290.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">이미지 표현 y</text>
+  <text x="287.0" y="310.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">D</text>
+  <text x="287.0" y="344.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">768</text>
+  <path d="M184.0 293.0 L196.0 293.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M204.0 293.0 L196.0 289.0 L196.0 297.0 Z" fill="#6b7280"/>
+  <text x="473.0" y="252.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">분류 헤드</text>
+  <rect x="393.0" y="262.0" width="160.0" height="62.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="473.0" y="290.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">클래스 점수</text>
+  <text x="473.0" y="310.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">K</text>
+  <text x="473.0" y="344.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">K = 클래스 수</text>
+  <path d="M370.0 293.0 L382.0 293.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M390.0 293.0 L382.0 289.0 L382.0 297.0 Z" fill="#6b7280"/>
+  <path d="M659.0 192.0 L659.0 214.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M659.0 214.0 L101.0 214.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M101.0 214.0 L101.0 226.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M101.0 234.0 L105.0 226.0 L97.0 226.0 Z" fill="#6b7280"/>
+  <rect x="579.0" y="262.0" width="160.0" height="90.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="659.0" y="286.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">패치 위치의 출력</text>
+  <text x="659.0" y="306.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">196개는 기본 설정에서</text>
+  <text x="659.0" y="324.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">분류에 쓰지 않는다</text>
+  <text x="659.0" y="342.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">(3.1절, 식 (4))</text>
+  <text x="24.0" y="384.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">N = HW / P² (3.1절). 패치 수 N이 곧 Transformer의 시퀀스 길이이고, [class] 토큰 하나가 더해져 N+1이 된다.</text>
+</svg>

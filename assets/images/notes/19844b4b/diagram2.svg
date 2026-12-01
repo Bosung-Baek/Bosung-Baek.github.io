@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="패치 크기와 해상도에 따른 토큰 수 비교">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="24.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">패치 크기와 해상도가 토큰 수 N을 정한다: N = HW / P²</text>
+  <text x="24.0" y="52.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">격자 한 칸이 패치 하나. 칸 수는 식에 대입해 계산한 값이다.</text>
+  <rect x="40.0" y="150.0" width="126.0" height="126.0" rx="0" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M58.0 150.0 L58.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M40.0 168.0 L166.0 168.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M76.0 150.0 L76.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M40.0 186.0 L166.0 186.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M94.0 150.0 L94.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M40.0 204.0 L166.0 204.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M112.0 150.0 L112.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M40.0 222.0 L166.0 222.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M130.0 150.0 L130.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M40.0 240.0 L166.0 240.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M148.0 150.0 L148.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M40.0 258.0 L166.0 258.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <text x="103.0" y="138.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">224×224, P = 32</text>
+  <text x="103.0" y="312.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">7 × 7 → N = 49</text>
+  <text x="103.0" y="333.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#444b59">N² = 2,401</text>
+  <text x="103.0" y="354.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#444b59">기준</text>
+  <rect x="272.0" y="150.0" width="126.0" height="126.0" rx="0" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M281.0 150.0 L281.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 159.0 L398.0 159.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M290.0 150.0 L290.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 168.0 L398.0 168.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M299.0 150.0 L299.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 177.0 L398.0 177.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M308.0 150.0 L308.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 186.0 L398.0 186.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M317.0 150.0 L317.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 195.0 L398.0 195.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M326.0 150.0 L326.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 204.0 L398.0 204.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M335.0 150.0 L335.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 213.0 L398.0 213.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M344.0 150.0 L344.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 222.0 L398.0 222.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M353.0 150.0 L353.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 231.0 L398.0 231.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M362.0 150.0 L362.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 240.0 L398.0 240.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M371.0 150.0 L371.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 249.0 L398.0 249.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M380.0 150.0 L380.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 258.0 L398.0 258.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M389.0 150.0 L389.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M272.0 267.0 L398.0 267.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <text x="335.0" y="138.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">224×224, P = 16</text>
+  <text x="335.0" y="312.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">14 × 14 → N = 196</text>
+  <text x="335.0" y="333.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#444b59">N² = 38,416</text>
+  <text x="335.0" y="354.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">N 4배 · N² 16배</text>
+  <rect x="504.0" y="60.0" width="216.0" height="216.0" rx="0" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <path d="M513.0 60.0 L513.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 69.0 L720.0 69.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M522.0 60.0 L522.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 78.0 L720.0 78.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M531.0 60.0 L531.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 87.0 L720.0 87.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M540.0 60.0 L540.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 96.0 L720.0 96.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M549.0 60.0 L549.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 105.0 L720.0 105.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M558.0 60.0 L558.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 114.0 L720.0 114.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M567.0 60.0 L567.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 123.0 L720.0 123.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M576.0 60.0 L576.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 132.0 L720.0 132.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M585.0 60.0 L585.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 141.0 L720.0 141.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M594.0 60.0 L594.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 150.0 L720.0 150.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M603.0 60.0 L603.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 159.0 L720.0 159.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M612.0 60.0 L612.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 168.0 L720.0 168.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M621.0 60.0 L621.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 177.0 L720.0 177.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M630.0 60.0 L630.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 186.0 L720.0 186.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M639.0 60.0 L639.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 195.0 L720.0 195.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M648.0 60.0 L648.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 204.0 L720.0 204.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M657.0 60.0 L657.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 213.0 L720.0 213.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M666.0 60.0 L666.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 222.0 L720.0 222.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M675.0 60.0 L675.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 231.0 L720.0 231.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M684.0 60.0 L684.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 240.0 L720.0 240.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M693.0 60.0 L693.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 249.0 L720.0 249.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M702.0 60.0 L702.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 258.0 L720.0 258.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M711.0 60.0 L711.0 276.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <path d="M504.0 267.0 L720.0 267.0" stroke="#1b46c9" stroke-width="0.6" fill="none"/>
+  <text x="612.0" y="48.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">384×384, P = 16</text>
+  <text x="612.0" y="312.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">24 × 24 → N = 576</text>
+  <text x="612.0" y="333.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#444b59">N² = 331,776</text>
+  <text x="612.0" y="354.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">N 약 2.9배 · N² 약 8.6배</text>
+  <path d="M176.0 213.0 L254.0 213.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M262.0 213.0 L254.0 209.0 L254.0 217.0 Z" fill="#6b7280"/>
+  <text x="219.0" y="203.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">패치 절반</text>
+  <path d="M408.0 213.0 L486.0 213.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M494.0 213.0 L486.0 209.0 L486.0 217.0 Z" fill="#6b7280"/>
+  <text x="451.0" y="203.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">해상도 ↑</text>
+  <text x="24.0" y="388.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">N²은 self-attention이 보는 패치 쌍의 수. 층당 복잡도 O(n²·d)의 n이 여기서는 N이다.</text>
+</svg>
