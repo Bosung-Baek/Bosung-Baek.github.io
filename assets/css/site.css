@@ -200,8 +200,10 @@ main { padding-block: 56px 96px; min-height: 70vh; }
 .prose pre { padding: 16px 18px; border-radius: 10px; background: var(--code); overflow-x: auto; line-height: 1.6; }
 .prose pre code { padding: 0; background: none; font-size: 14.5px; }
 .prose table { display: block; width: max-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: .92em; line-height: 1.5; }
-.prose th, .prose td { padding: 8px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-.prose th { border-bottom: 2px solid var(--ink-3); font-weight: 650; white-space: nowrap; }
+.prose th, .prose td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: normal; word-break: keep-all; }
+.prose th { border-bottom: 2px solid var(--ink-3); font-weight: 650; }
+/* 첫 열은 행 이름이라 줄바꿈하지 않는다. 표가 넓으면 머리글이 띄어쓰기에서 줄바꿈되고, 그래도 넘치면 가로로 스크롤된다. */
+.prose th:first-child, .prose td:first-child { white-space: nowrap; }
 .prose mjx-container { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
 
 /* ── manage / write ── */
