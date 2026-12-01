@@ -1,0 +1,6 @@
+{% comment %} 논문 계보 화면과 미리보기가 함께 쓰는 자료와 스크립트. 자료: _data/paper_map.yml {% endcomment %}
+{% assign map = site.data.paper_map %}
+{% capture lineage_posts %}{% for p in map.papers %}{% if p.key %}{% for post in site.posts %}{% if post.path contains p.key %}{{ p.id }}|{{ post.url | relative_url }},{% endif %}{% endfor %}{% endif %}{% endfor %}{% endcapture %}
+<script type="application/json" id="lineage-data">{"threads": {{ map.threads | jsonify }}, "papers": {{ map.papers | jsonify }}}</script>
+<script type="application/json" id="lineage-posts">{{ lineage_posts | strip | jsonify }}</script>
+<script defer src="{{ '/assets/js/paper-lineage.js' | relative_url }}"></script>

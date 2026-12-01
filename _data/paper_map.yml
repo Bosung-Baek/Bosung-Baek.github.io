@@ -1,27 +1,61 @@
-# 논문 계보 화면(/notes/map/)의 자료입니다.
-# - 논문 하나가 항목 하나. task는 아래 tasks의 id 가운데 하나, keywords는 자유롭게 2~4개.
-# - key: 리뷰 글 파일 이름 끝의 8자. 그 글이 발행되면 화면에서 '리뷰 있음'으로 바뀝니다.
-# - source: plan(읽기 목록) / seminar(연구실 세미나에서 다룸) / extra(그 밖에 읽은 것)
-# - builds_on: 이 논문이 이어받은 앞 논문. state는 confirmed(읽고 확인) 또는 expected(읽기 전 예상).
-#   why는 무엇을 이어받았는지 한 문장. 공개 화면에 그대로 나옵니다.
-tasks:
-  - {id: vlm, name: "기초 구조·VLM"}
-  - {id: efficiency, name: "토큰·추론 효율"}
-  - {id: codec, name: "영상 압축·복원"}
-  - {id: video, name: "영상 이해·기억"}
-  - {id: geometry, name: "3D 기하·표현"}
-  - {id: spatial, name: "공간 이해·기억"}
-  - {id: action, name: "행동·로봇"}
-  - {id: world, name: "생성·월드 모델"}
-  - {id: verify, name: "에이전트·검증"}
-  - {id: inspection, name: "산업 검사"}
+# 논문 계보 화면(/notes/map/)과 Notes 목록 위 미리보기의 자료입니다. 이 파일은 공개됩니다.
+#
+# threads (줄기): 계보를 보여 주는 단위입니다. 화면은 줄기 하나를 연도 순 연표로 그립니다.
+#   name은 화면에 나오는 이름, about은 그 줄기가 무엇을 따라가는지 한 문장.
+# papers: 논문 하나가 항목 하나.
+#   threads   이 논문이 속한 줄기의 id (하나 이상, 여러 개도 됨)
+#   keywords  검색용 낱말 2~4개. 이미 쓰인 표기를 다시 씁니다.
+#   source    plan(읽기 목록) / seminar(연구실 세미나에서 리뷰) / extra(그 밖에 읽은 것)
+#   key       리뷰 글 파일 이름 끝의 8자. 그 글이 발행되면 화면에서 '리뷰'로 표시됩니다.
+#   builds_on 이 논문이 방법이나 표현을 이어받은 앞 논문. 데이터셋이나 도구로 쓴 것은 적지 않습니다.
+#             state: confirmed(읽고 확인) / expected(읽기 전 예상). why: 무엇을 이어받았는지 한 문장.
+threads:
+  - id: transformer
+    name: "Transformer와 attention"
+    about: "순환을 attention으로 바꾼 구조가 이미지, 영상, 분할로 넓어지는 흐름."
+  - id: gs
+    name: "3D Gaussian Splatting"
+    about: "장면을 가우시안의 집합으로 나타내는 표현과, 그것을 고치고 줄이고 생성하는 방법."
+  - id: light
+    name: "지식 증류와 가지치기"
+    about: "큰 모델의 성능을 작은 모델로 옮기거나 필요 없는 부분을 덜어 내는 방법."
+  - id: token
+    name: "시각 토큰과 추론 비용"
+    about: "토큰 수가 비용을 정한다는 데서 출발해, 토큰을 줄이거나 같은 계산을 더 빨리 하는 방법."
+  - id: vlm
+    name: "시각-언어 모델"
+    about: "이미지와 언어를 한 모델에서 다루는 방법과 그 평가."
+  - id: recon
+    name: "여러 장의 영상에서 3D로"
+    about: "여러 시점의 영상으로 카메라와 장면의 3D 구조를 되살리는 방법."
+  - id: codec
+    name: "영상 압축과 복원"
+    about: "영상을 줄여 담는 코덱과, 압축된 표현이나 저해상도 영상에서 다시 살려 내는 방법."
+  - id: video
+    name: "긴 영상 이해와 기억"
+    about: "긴 영상에서 답과 그 근거가 되는 구간을 찾고, 본 것을 기억해 두는 방법."
+  - id: spatial
+    name: "3D 장면 이해와 공간 기억"
+    about: "실내 장면을 3D로 이해하고, 돌아다니며 본 공간을 기억하는 방법과 평가."
+  - id: action
+    name: "행동과 로봇 학습"
+    about: "보고 판단한 것을 행동으로 옮기는 정책과 그 학습 방법."
+  - id: world
+    name: "생성과 월드 모델"
+    about: "다음에 일어날 일을 만들어 내는 생성 모델과, 그것으로 계획하고 평가하는 방법."
+  - id: verify
+    name: "에이전트와 검증"
+    about: "스스로 행동하는 모델과, 그 답과 결과를 믿어도 되는지 가리는 방법."
+  - id: inspect
+    name: "산업 검사"
+    about: "정상 표본만으로 결함을 찾는 이상 탐지와 그 데이터셋."
 papers:
   - id: R01
     short: "Transformer"
     title: "Attention Is All You Need"
     venue: "NeurIPS 2017"
     year: 2017
-    task: vlm
+    threads: [transformer]
     keywords: ["Transformer", "attention"]
     source: plan
     key: "5136a365"
@@ -30,19 +64,18 @@ papers:
     title: "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
     venue: "ICLR 2021"
     year: 2021
-    task: vlm
+    threads: [transformer, token]
     keywords: ["ViT", "Transformer", "사전학습", "이미지 분류"]
     source: plan
     key: "19844b4b"
     builds_on:
       - {id: R01, state: confirmed, why: "Transformer의 인코더와 multi-head self-attention을 그대로 쓴다. 층당 복잡도 O(n²·d)의 n이 패치 수 N = HW/P²가 된다."}
-      - {id: R03, state: confirmed, why: "ViT의 VTAB 평가에 CLEVR에서 만든 과제(Clevr-Count, Clevr-Dist)가 들어 있다."}
   - id: R03
     short: "CLEVR"
     title: "CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning"
     venue: "CVPR 2017"
     year: 2017
-    task: vlm
+    threads: [vlm]
     keywords: ["데이터셋", "추론 진단", "벤치마크"]
     source: plan
   - id: R04
@@ -50,7 +83,7 @@ papers:
     title: "Learning Transferable Visual Models From Natural Language Supervision"
     venue: "ICML 2021"
     year: 2021
-    task: vlm
+    threads: [vlm]
     keywords: ["대조 학습", "사전학습", "VLM"]
     source: plan
   - id: R05
@@ -58,7 +91,7 @@ papers:
     title: "Overview of the High Efficiency Video Coding (HEVC) Standard"
     venue: "IEEE Transactions on Circuits and Systems for Video Technology 2012"
     year: 2012
-    task: codec
+    threads: [codec]
     keywords: ["영상 코덱"]
     source: plan
   - id: R06
@@ -66,7 +99,7 @@ papers:
     title: "End-to-end Optimized Image Compression"
     venue: "ICLR 2017"
     year: 2017
-    task: codec
+    threads: [codec]
     keywords: ["학습 기반 압축"]
     source: plan
   - id: R07
@@ -74,7 +107,7 @@ papers:
     title: "In Defense of the Eight-Point Algorithm"
     venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence 1997"
     year: 1997
-    task: geometry
+    threads: [recon]
     keywords: ["다중 시점 기하"]
     source: plan
   - id: R08
@@ -82,7 +115,7 @@ papers:
     title: "Structure-from-Motion Revisited"
     venue: "CVPR 2016"
     year: 2016
-    task: geometry
+    threads: [recon]
     keywords: ["다중 시점 기하", "3D 복원"]
     source: plan
   - id: R09
@@ -90,7 +123,7 @@ papers:
     title: "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation"
     venue: "CVPR 2017"
     year: 2017
-    task: geometry
+    threads: [spatial]
     keywords: ["점 구름"]
     source: plan
   - id: R10
@@ -98,7 +131,7 @@ papers:
     title: "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models"
     venue: "ICML 2023"
     year: 2023
-    task: vlm
+    threads: [vlm]
     keywords: ["VLM", "사전학습"]
     source: plan
   - id: R11
@@ -106,18 +139,17 @@ papers:
     title: "Token Merging: Your ViT But Faster"
     venue: "ICLR 2023"
     year: 2023
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "ViT", "추론 효율"]
     source: plan
     builds_on:
-      - {id: R01, state: expected, why: "토큰 수 n을 줄였을 때의 이득을 따지는 기준이 self-attention의 O(n²·d)다."}
-      - {id: R02, state: expected, why: "줄이는 대상이 ViT의 토큰 수 N = HW/P²다. 연산량이 비슷하면 성능도 비슷하다는 ViT의 관찰이 기준이 된다."}
+      - {id: R02, state: expected, why: "줄이는 대상이 ViT가 만든 시각 토큰이다. 토큰 수 N = HW/P²가 비용을 정한다."}
   - id: R12
     short: "LLaVA"
     title: "Visual Instruction Tuning"
     venue: "NeurIPS 2023"
     year: 2023
-    task: vlm
+    threads: [vlm]
     keywords: ["VLM", "지시 튜닝"]
     source: plan
   - id: R13
@@ -125,7 +157,7 @@ papers:
     title: "Compressed Video Action Recognition"
     venue: "CVPR 2018"
     year: 2018
-    task: codec
+    threads: [codec]
     keywords: ["압축 영역 입력", "영상 코덱", "영상 이해"]
     source: plan
   - id: R14
@@ -133,51 +165,48 @@ papers:
     title: "Is Space-Time Attention All You Need for Video Understanding?"
     venue: "ICML 2021"
     year: 2021
-    task: video
+    threads: [transformer, video]
     keywords: ["Transformer", "attention", "영상 이해"]
     source: plan
     builds_on:
-      - {id: R01, state: expected, why: "순서 정보를 계산 구조가 아니라 입력에 더하는 방식이 시간 순서를 다루는 출발점이 된다."}
-      - {id: R02, state: expected, why: "프레임마다의 공간 토큰 수가 ViT의 N이고, ViT 부록의 축별 attention이 분리 attention과 이어질 수 있다."}
+      - {id: R01, state: expected, why: "순서 정보를 계산 구조가 아니라 입력에 더하는 방식을 시간 순서에도 쓴다."}
+      - {id: R02, state: expected, why: "프레임마다의 공간 토큰이 ViT의 패치 토큰이고, 여기에 시간 축의 attention을 더한다."}
   - id: R15
     short: "FlashAttention"
     title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
     venue: "NeurIPS 2022"
     year: 2022
-    task: efficiency
+    threads: [transformer, token]
     keywords: ["attention", "메모리 I/O", "추론 효율"]
     source: plan
     builds_on:
-      - {id: R01, state: expected, why: "dot-product attention의 비용을 연산량이 아니라 중간 결과의 크기와 메모리 이동으로 본다."}
-      - {id: R02, state: expected, why: "ViT 부록의 관찰, 실제 속도는 이론 FLOPs로 잘 예측되지 않는다는 점과 이어진다."}
+      - {id: R01, state: expected, why: "같은 attention 계산을 결과는 그대로 두고 메모리 이동을 줄여 빠르게 한다."}
   - id: R16
     short: "FastV"
     title: "An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models"
     venue: "ECCV 2024"
     year: 2024
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "VLM", "추론 효율"]
     source: plan
     builds_on:
-      - {id: R01, state: expected, why: "토큰 수 n을 줄였을 때의 이득을 따지는 기준이 self-attention의 O(n²·d)다."}
-      - {id: R02, state: expected, why: "줄이는 대상이 ViT의 토큰 수 N = HW/P²다. 연산량이 비슷하면 성능도 비슷하다는 ViT의 관찰이 기준이 된다."}
+      - {id: R02, state: expected, why: "줄이는 대상이 ViT가 만든 시각 토큰이다. 토큰 수 N = HW/P²가 비용을 정한다."}
   - id: R17
     short: "VisionZip"
     title: "VisionZip: Longer is Better but Not Necessary in Vision Language Models"
     venue: "CVPR 2025"
     year: 2025
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "VLM", "추론 효율"]
     source: plan
     builds_on:
-      - {id: R01, state: expected, why: "토큰 수 n을 줄였을 때의 이득을 따지는 기준이 self-attention의 O(n²·d)다."}
-      - {id: R02, state: expected, why: "줄이는 대상이 ViT의 토큰 수 N = HW/P²다. 연산량이 비슷하면 성능도 비슷하다는 ViT의 관찰이 기준이 된다."}
+      - {id: R02, state: expected, why: "줄이는 대상이 ViT가 만든 시각 토큰이다. 토큰 수 N = HW/P²가 비용을 정한다."}
   - id: R18
     short: "CoPE-VideoLM"
     title: "CoPE-VideoLM: Leveraging Codec Primitives For Efficient Video Language Modeling"
     venue: "NeurIPS 2026"
     year: 2026
-    task: codec
+    threads: [codec]
     keywords: ["압축 영역 입력", "영상 코덱", "VLM"]
     source: plan
   - id: R19
@@ -185,7 +214,7 @@ papers:
     title: "ScanNet: Richly-Annotated 3D Reconstructions of Indoor Scenes"
     venue: "CVPR 2017"
     year: 2017
-    task: spatial
+    threads: [spatial]
     keywords: ["데이터셋", "3D 장면 이해"]
     source: plan
   - id: R20
@@ -193,7 +222,7 @@ papers:
     title: "ScanRefer: 3D Object Localization in RGB-D Scans using Natural Language"
     venue: "ECCV 2020"
     year: 2020
-    task: spatial
+    threads: [spatial]
     keywords: ["3D grounding", "데이터셋"]
     source: plan
   - id: R21
@@ -201,7 +230,7 @@ papers:
     title: "ReferIt3D: Neural Listeners for Fine-Grained 3D Object Identification in Real-World Scenes"
     venue: "ECCV 2020"
     year: 2020
-    task: spatial
+    threads: [spatial]
     keywords: ["3D grounding", "데이터셋"]
     source: plan
   - id: R22
@@ -209,7 +238,7 @@ papers:
     title: "RIO: 3D Object Instance Re-Localization in Changing Indoor Environments"
     venue: "ICCV 2019"
     year: 2019
-    task: spatial
+    threads: [spatial]
     keywords: ["변화하는 장면", "데이터셋"]
     source: plan
   - id: R23
@@ -217,7 +246,7 @@ papers:
     title: "Habitat: A Platform for Embodied AI Research"
     venue: "ICCV 2019"
     year: 2019
-    task: spatial
+    threads: [spatial]
     keywords: ["embodied", "시뮬레이터"]
     source: plan
   - id: R24
@@ -225,7 +254,7 @@ papers:
     title: "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces"
     venue: "CVPR 2025"
     year: 2025
-    task: spatial
+    threads: [spatial]
     keywords: ["공간 추론", "벤치마크", "VLM"]
     source: plan
   - id: R25
@@ -233,7 +262,7 @@ papers:
     title: "3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning"
     venue: "CVPR 2025"
     year: 2025
-    task: spatial
+    threads: [spatial]
     keywords: ["기억", "embodied", "탐색"]
     source: plan
   - id: R26
@@ -241,7 +270,7 @@ papers:
     title: "Ego4D: Around the World in 3,000 Hours of Egocentric Video"
     venue: "CVPR 2022"
     year: 2022
-    task: video
+    threads: [video]
     keywords: ["데이터셋", "1인칭 영상", "벤치마크"]
     source: plan
   - id: R27
@@ -249,7 +278,7 @@ papers:
     title: "Detecting Moments and Highlights in Videos via Natural Language Queries"
     venue: "NeurIPS 2021"
     year: 2021
-    task: video
+    threads: [video]
     keywords: ["시간 근거", "데이터셋"]
     source: plan
   - id: R28
@@ -257,7 +286,7 @@ papers:
     title: "Can I Trust Your Answer? Visually Grounded Video Question Answering"
     venue: "CVPR 2024"
     year: 2024
-    task: video
+    threads: [video]
     keywords: ["시간 근거", "영상 질의응답", "벤치마크"]
     source: plan
   - id: R29
@@ -265,7 +294,7 @@ papers:
     title: "LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding"
     venue: "NeurIPS 2024"
     year: 2024
-    task: video
+    threads: [video]
     keywords: ["긴 영상", "벤치마크"]
     source: plan
   - id: R30
@@ -273,7 +302,7 @@ papers:
     title: "Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis"
     venue: "CVPR 2025"
     year: 2025
-    task: video
+    threads: [video]
     keywords: ["영상 이해", "벤치마크", "VLM"]
     source: plan
   - id: R31
@@ -281,7 +310,7 @@ papers:
     title: "Qwen2.5-VL Technical Report"
     venue: "arXiv 2025"
     year: 2025
-    task: vlm
+    threads: [vlm]
     keywords: ["VLM", "영상 이해"]
     source: plan
   - id: R32
@@ -289,7 +318,7 @@ papers:
     title: "FrameFusion: Combining Similarity and Importance for Video Token Reduction on Large Vision Language Models"
     venue: "ICCV 2025"
     year: 2025
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "영상 이해", "VLM"]
     source: plan
   - id: R33
@@ -297,7 +326,7 @@ papers:
     title: "MeToM: Metadata-Guided Token Merging for Efficient Video LLMs"
     venue: "CVPR 2026"
     year: 2026
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "영상 이해", "VLM"]
     source: plan
   - id: R34
@@ -305,7 +334,7 @@ papers:
     title: "StreamingTOM: Streaming Token Compression for Efficient Video Understanding"
     venue: "CVPR 2026"
     year: 2026
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "스트리밍", "영상 이해"]
     source: plan
   - id: R35
@@ -313,7 +342,7 @@ papers:
     title: "DUSt3R: Geometric 3D Vision Made Easy"
     venue: "CVPR 2024"
     year: 2024
-    task: geometry
+    threads: [recon]
     keywords: ["3D 복원", "Transformer"]
     source: plan
   - id: R36
@@ -321,7 +350,7 @@ papers:
     title: "Learning To Explore Using Active Neural SLAM"
     venue: "ICLR 2020"
     year: 2020
-    task: spatial
+    threads: [spatial]
     keywords: ["탐색", "embodied"]
     source: plan
   - id: R37
@@ -329,7 +358,7 @@ papers:
     title: "VGGT: Visual Geometry Grounded Transformer"
     venue: "CVPR 2025"
     year: 2025
-    task: geometry
+    threads: [recon]
     keywords: ["3D 복원", "Transformer"]
     source: plan
   - id: R38
@@ -337,7 +366,7 @@ papers:
     title: "Embodied VideoAgent: Persistent Memory from Egocentric Videos and Embodied Sensors Enables Dynamic Scene Understanding"
     venue: "ICCV 2025"
     year: 2025
-    task: spatial
+    threads: [spatial]
     keywords: ["기억", "embodied", "1인칭 영상"]
     source: plan
   - id: R39
@@ -345,7 +374,7 @@ papers:
     title: "OASIS-Map: Object-Level Change Detection in Multi-Session Mapping using Semantic Correspondence Matching"
     venue: "arXiv 2026"
     year: 2026
-    task: spatial
+    threads: [spatial]
     keywords: ["변화하는 장면", "지도 작성"]
     source: plan
   - id: R40
@@ -353,7 +382,7 @@ papers:
     title: "ReWind: Understanding Long Videos with Instructed Learnable Memory"
     venue: "CVPR 2025"
     year: 2025
-    task: video
+    threads: [video]
     keywords: ["긴 영상", "기억"]
     source: plan
   - id: R41
@@ -361,7 +390,7 @@ papers:
     title: "CaST-Bench: Benchmarking Causal Chain-Grounded Spatio-Temporal Reasoning for Video Question Answering"
     venue: "CVPR 2026"
     year: 2026
-    task: video
+    threads: [video]
     keywords: ["영상 질의응답", "시간 근거", "벤치마크"]
     source: plan
   - id: R42
@@ -369,7 +398,7 @@ papers:
     title: "MemInStream: Memorizing or Merely Recognizing? Rethinking Streaming Video Memory Evaluation"
     venue: "arXiv 2026"
     year: 2026
-    task: video
+    threads: [video]
     keywords: ["스트리밍", "기억", "벤치마크"]
     source: plan
   - id: R43
@@ -377,7 +406,7 @@ papers:
     title: "S-EMBER: A Large-Scale Benchmark for Streaming Egocentric Memory Retrieval"
     venue: "arXiv 2026"
     year: 2026
-    task: video
+    threads: [video]
     keywords: ["스트리밍", "기억", "1인칭 영상", "벤치마크"]
     source: plan
   - id: R44
@@ -385,7 +414,7 @@ papers:
     title: "Q-learning"
     venue: "Machine Learning 1992"
     year: 1992
-    task: action
+    threads: [action]
     keywords: ["강화학습"]
     source: plan
   - id: R45
@@ -393,7 +422,7 @@ papers:
     title: "Planning and acting in partially observable stochastic domains"
     venue: "Artificial Intelligence 1998"
     year: 1998
-    task: action
+    threads: [action]
     keywords: ["부분 관측", "계획"]
     source: plan
   - id: R46
@@ -401,7 +430,7 @@ papers:
     title: "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning"
     venue: "International Conference on Artificial Intelligence and Statistics 2011"
     year: 2011
-    task: action
+    threads: [action]
     keywords: ["모방학습"]
     source: plan
   - id: R47
@@ -409,7 +438,7 @@ papers:
     title: "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware"
     venue: "RSS 2023"
     year: 2023
-    task: action
+    threads: [action]
     keywords: ["모방학습", "로봇 조작"]
     source: plan
   - id: R48
@@ -417,7 +446,7 @@ papers:
     title: "OpenVLA: An Open-Source Vision-Language-Action Model"
     venue: "CoRL 2025"
     year: 2025
-    task: action
+    threads: [action]
     keywords: ["VLA", "로봇 조작"]
     source: plan
   - id: R49
@@ -425,7 +454,7 @@ papers:
     title: "Denoising Diffusion Probabilistic Models"
     venue: "NeurIPS 2020"
     year: 2020
-    task: world
+    threads: [world]
     keywords: ["확산 모델"]
     source: plan
   - id: R50
@@ -433,7 +462,7 @@ papers:
     title: "Learning Latent Dynamics for Planning from Pixels"
     venue: "ICML 2019"
     year: 2019
-    task: world
+    threads: [world]
     keywords: ["월드 모델", "계획"]
     source: plan
   - id: R51
@@ -441,7 +470,7 @@ papers:
     title: "Dream to Control: Learning Behaviors by Latent Imagination"
     venue: "ICLR 2020"
     year: 2020
-    task: world
+    threads: [world]
     keywords: ["월드 모델", "강화학습"]
     source: plan
   - id: R52
@@ -449,7 +478,7 @@ papers:
     title: "ReAct: Synergizing Reasoning and Acting in Language Models"
     venue: "ICLR 2023"
     year: 2023
-    task: verify
+    threads: [verify]
     keywords: ["에이전트"]
     source: plan
   - id: R53
@@ -457,7 +486,7 @@ papers:
     title: "On Calibration of Modern Neural Networks"
     venue: "ICML 2017"
     year: 2017
-    task: verify
+    threads: [verify]
     keywords: ["보정"]
     source: plan
   - id: R54
@@ -465,7 +494,7 @@ papers:
     title: "Selective Classification for Deep Neural Networks"
     venue: "NeurIPS 2017"
     year: 2017
-    task: verify
+    threads: [verify]
     keywords: ["보류"]
     source: plan
   - id: R55
@@ -473,7 +502,7 @@ papers:
     title: "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments"
     venue: "NeurIPS 2024"
     year: 2024
-    task: verify
+    threads: [verify]
     keywords: ["에이전트", "벤치마크"]
     source: plan
   - id: R56
@@ -481,7 +510,7 @@ papers:
     title: "Magma: A Foundation Model for Multimodal AI Agents"
     venue: "CVPR 2025"
     year: 2025
-    task: verify
+    threads: [verify]
     keywords: ["에이전트", "VLM"]
     source: plan
   - id: R57
@@ -489,7 +518,7 @@ papers:
     title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
     venue: "ACM Symposium on Operating Systems Principles 2023"
     year: 2023
-    task: efficiency
+    threads: [token]
     keywords: ["서빙", "추론 효율"]
     source: plan
   - id: R58
@@ -497,7 +526,7 @@ papers:
     title: "SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference"
     venue: "Conference on Empirical Methods in Natural Language Processing 2026"
     year: 2026
-    task: efficiency
+    threads: [token]
     keywords: ["토큰 줄이기", "서빙", "VLM"]
     source: plan
   - id: R59
@@ -505,7 +534,7 @@ papers:
     title: "CoDecide: Content-Adaptive Video Decoding for High-Throughput Video Analytics"
     venue: "arXiv 2026"
     year: 2026
-    task: codec
+    threads: [codec]
     keywords: ["영상 코덱", "추론 효율"]
     source: plan
   - id: R60
@@ -513,7 +542,7 @@ papers:
     title: "MLPerf Inference Benchmark"
     venue: "International Symposium on Computer Architecture 2020"
     year: 2020
-    task: efficiency
+    threads: [token]
     keywords: ["서빙", "벤치마크", "추론 효율"]
     source: plan
   - id: R61
@@ -521,7 +550,7 @@ papers:
     title: "See, Remember, Explore: A Benchmark and Baselines for Streaming Spatial Reasoning"
     venue: "arXiv 2026"
     year: 2026
-    task: spatial
+    threads: [spatial]
     keywords: ["공간 추론", "스트리밍", "벤치마크"]
     source: plan
   - id: R62
@@ -529,7 +558,7 @@ papers:
     title: "Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models"
     venue: "arXiv 2026"
     year: 2026
-    task: spatial
+    threads: [spatial]
     keywords: ["공간 추론", "스트리밍", "VLM"]
     source: plan
   - id: R63
@@ -537,7 +566,7 @@ papers:
     title: "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis"
     venue: "ECCV 2020"
     year: 2020
-    task: geometry
+    threads: [gs, recon]
     keywords: ["새 시점 합성"]
     source: plan
   - id: R64
@@ -545,7 +574,7 @@ papers:
     title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
     venue: "ACM Transactions on Graphics 2023"
     year: 2023
-    task: geometry
+    threads: [gs]
     keywords: ["새 시점 합성", "Gaussian Splatting"]
     source: plan
   - id: R65
@@ -553,7 +582,7 @@ papers:
     title: "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering"
     venue: "CVPR 2024"
     year: 2024
-    task: geometry
+    threads: [gs]
     keywords: ["새 시점 합성", "Gaussian Splatting"]
     source: plan
   - id: R66
@@ -561,7 +590,7 @@ papers:
     title: "Towards Total Recall in Industrial Anomaly Detection"
     venue: "CVPR 2022"
     year: 2022
-    task: inspection
+    threads: [inspect]
     keywords: ["이상 탐지"]
     source: plan
   - id: R67
@@ -569,7 +598,7 @@ papers:
     title: "Real-IAD: A Real-World Multi-View Dataset for Benchmarking Versatile Industrial Anomaly Detection"
     venue: "CVPR 2024"
     year: 2024
-    task: inspection
+    threads: [inspect]
     keywords: ["이상 탐지", "데이터셋"]
     source: plan
   - id: R68
@@ -577,7 +606,7 @@ papers:
     title: "The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection"
     venue: "International Journal of Computer Vision 2026"
     year: 2026
-    task: inspection
+    threads: [inspect]
     keywords: ["이상 탐지", "데이터셋"]
     source: plan
   - id: R69
@@ -585,7 +614,7 @@ papers:
     title: "ActiveInspect: GRPO-Optimized Multi-Sensor Evidence Selection for Industrial Defect Detection"
     venue: "Sensors 2026"
     year: 2026
-    task: inspection
+    threads: [inspect]
     keywords: ["이상 탐지", "다중 센서"]
     source: plan
   - id: R70
@@ -593,7 +622,7 @@ papers:
     title: "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion"
     venue: "RSS 2023"
     year: 2023
-    task: action
+    threads: [action]
     keywords: ["확산 모델", "모방학습", "로봇 조작"]
     source: plan
   - id: R71
@@ -601,7 +630,7 @@ papers:
     title: "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success"
     venue: "RSS 2025"
     year: 2025
-    task: action
+    threads: [action]
     keywords: ["VLA", "로봇 조작"]
     source: plan
   - id: R72
@@ -609,7 +638,7 @@ papers:
     title: "SAFE: Multitask Failure Detection for Vision-Language-Action Models"
     venue: "NeurIPS 2025"
     year: 2025
-    task: action
+    threads: [action]
     keywords: ["VLA", "실패 탐지"]
     source: plan
   - id: R73
@@ -617,7 +646,7 @@ papers:
     title: "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning"
     venue: "NeurIPS 2023"
     year: 2023
-    task: action
+    threads: [action]
     keywords: ["벤치마크", "로봇 조작"]
     source: plan
   - id: R74
@@ -625,7 +654,7 @@ papers:
     title: "LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models"
     venue: "CVPR 2026"
     year: 2026
-    task: action
+    threads: [action]
     keywords: ["벤치마크", "VLA"]
     source: plan
   - id: R75
@@ -633,7 +662,7 @@ papers:
     title: "NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking"
     venue: "NeurIPS 2024"
     year: 2024
-    task: world
+    threads: [world]
     keywords: ["자율주행", "벤치마크"]
     source: plan
   - id: R76
@@ -641,7 +670,7 @@ papers:
     title: "Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability"
     venue: "NeurIPS 2024"
     year: 2024
-    task: world
+    threads: [world]
     keywords: ["월드 모델", "자율주행"]
     source: plan
   - id: R77
@@ -649,7 +678,7 @@ papers:
     title: "WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World"
     venue: "CVPR 2026"
     year: 2026
-    task: world
+    threads: [world]
     keywords: ["월드 모델", "자율주행", "벤치마크"]
     source: plan
   - id: R78
@@ -657,7 +686,7 @@ papers:
     title: "WorldModelBench: Judging Video Generation Models As World Models"
     venue: "NeurIPS 2025"
     year: 2025
-    task: world
+    threads: [world]
     keywords: ["월드 모델", "벤치마크"]
     source: plan
   - id: R79
@@ -665,7 +694,7 @@ papers:
     title: "Structured 3D Latents for Scalable and Versatile 3D Generation"
     venue: "CVPR 2025"
     year: 2025
-    task: geometry
+    threads: [gs]
     keywords: ["3D 생성"]
     source: plan
   - id: R80
@@ -673,7 +702,7 @@ papers:
     title: "PhysGaussian: Physics-Integrated 3D Gaussians for Generative Dynamics"
     venue: "CVPR 2024"
     year: 2024
-    task: geometry
+    threads: [gs]
     keywords: ["Gaussian Splatting", "물리 시뮬레이션"]
     source: plan
   - id: R81
@@ -681,7 +710,7 @@ papers:
     title: "HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models"
     venue: "CVPR 2024"
     year: 2024
-    task: vlm
+    threads: [vlm]
     keywords: ["환각", "벤치마크", "VLM"]
     source: plan
   - id: R82
@@ -689,7 +718,7 @@ papers:
     title: "When Robots Should Say ''I Don't Know'': Benchmarking Abstention in Embodied Question Answering"
     venue: "CVPR 2026"
     year: 2026
-    task: verify
+    threads: [verify]
     keywords: ["보류", "embodied", "벤치마크"]
     source: plan
   - id: R83
@@ -697,7 +726,7 @@ papers:
     title: "Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification"
     venue: "arXiv 2026"
     year: 2026
-    task: verify
+    threads: [verify]
     keywords: ["에이전트", "평가"]
     source: plan
   - id: F01
@@ -705,7 +734,7 @@ papers:
     title: "GridProbe: Posterior-Probing for Adaptive Test-Time Compute in Long-Video VLMs"
     venue: "NeurIPS 2026"
     year: 2026
-    task: efficiency
+    threads: [token]
     keywords: ["긴 영상", "추론 효율", "VLM"]
     source: plan
   - id: F02
@@ -713,7 +742,7 @@ papers:
     title: "Vision to Geometry: 3D Spatial Memory for Sequential Embodied MLLM Reasoning and Exploration"
     venue: "NeurIPS 2026"
     year: 2026
-    task: spatial
+    threads: [spatial]
     keywords: ["기억", "embodied", "공간 추론"]
     source: plan
   - id: S01
@@ -721,7 +750,7 @@ papers:
     title: "Activating More Pixels in Image Super-Resolution Transformer"
     venue: "CVPR 2023"
     year: 2023
-    task: codec
+    threads: [transformer, codec]
     keywords: ["초해상도", "Transformer", "attention"]
     source: seminar
     key: "a3f1c27e"
@@ -733,7 +762,7 @@ papers:
     title: "DiffGS: Functional Gaussian Splatting Diffusion"
     venue: "NeurIPS 2024"
     year: 2024
-    task: geometry
+    threads: [gs, world]
     keywords: ["Gaussian Splatting", "3D 생성", "확산 모델"]
     source: seminar
     key: "c58a61f3"
@@ -741,13 +770,12 @@ papers:
       - {id: R64, state: confirmed, why: "3D Gaussian Splatting의 가우시안 속성(중심·회전·크기·불투명도·색)을 생성 대상으로 삼고, 학습 데이터도 3DGS로 맞춰 만든다."}
       - {id: R49, state: confirmed, why: "잠재 공간의 diffusion을 DDPM의 잡음 예측 목적 함수로 학습한다."}
       - {id: R09, state: confirmed, why: "3DGS를 잠재 벡터로 압축하는 인코더와 점 구름 조건 인코더로 PointNet을 고쳐 쓴다."}
-      - {id: R04, state: confirmed, why: "텍스트·이미지 조건 생성에 고정한 CLIP 인코더를 쓰고, 텍스트 일치도를 CLIP score로 잰다."}
   - id: S03
     short: "LP-3DGS"
     title: "LP-3DGS: Learning to Prune 3D Gaussian Splatting"
     venue: "NeurIPS 2024"
     year: 2024
-    task: geometry
+    threads: [gs, light]
     keywords: ["Gaussian Splatting", "가지치기", "새 시점 합성"]
     source: seminar
     key: "2d9e7b40"
@@ -758,7 +786,7 @@ papers:
     title: "3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting"
     venue: "CVPR 2025"
     year: 2025
-    task: geometry
+    threads: [gs]
     keywords: ["Gaussian Splatting", "새 시점 합성"]
     source: seminar
     key: "e16f0a8c"
@@ -769,7 +797,7 @@ papers:
     title: "Deep learning-based 3D reconstruction from multiple images: A survey"
     venue: "Neurocomputing 2024"
     year: 2024
-    task: geometry
+    threads: [recon]
     keywords: ["3D 복원", "서베이"]
     source: seminar
     key: "90b3d5a7"
@@ -778,7 +806,7 @@ papers:
     title: "SAM 3: Segment Anything with Concepts"
     venue: "ICLR 2026"
     year: 2026
-    task: vlm
+    threads: [transformer, vlm]
     keywords: ["분할", "파운데이션 모델", "데이터셋", "벤치마크"]
     source: seminar
     key: "4c7a2e6b"
@@ -786,13 +814,12 @@ papers:
       - {id: R01, state: confirmed, why: "이미지·텍스트 인코더가 Transformer이고, 검출기의 fusion encoder와 디코더가 cross-attention으로 프롬프트와 이미지를 잇는다."}
       - {id: R02, state: confirmed, why: "비전 인코더가 패치 14의 단일 스케일 ViT이고, 1008 해상도 입력을 대부분의 층에서 windowed attention으로 처리한다."}
       - {id: R04, state: expected, why: "이미지와 텍스트를 대조 학습으로 정렬한 인코더를 바탕으로 쓴다."}
-      - {id: R10, state: expected, why: "데이터 엔진의 첫 단계에서 캡션을 만드는 모델로 쓴다."}
   - id: X01
     short: "Frequency Attention KD"
     title: "Frequency Attention for Knowledge Distillation"
     venue: "WACV 2024"
     year: 2024
-    task: efficiency
+    threads: [light]
     keywords: ["지식 증류", "attention"]
     source: extra
     key: "250204"
@@ -801,18 +828,18 @@ papers:
     title: "Feature 3DGS: Supercharging 3D Gaussian Splatting to Enable Distilled Feature Fields"
     venue: "CVPR 2024"
     year: 2024
-    task: geometry
+    threads: [gs]
     keywords: ["Gaussian Splatting", "지식 증류"]
     source: extra
     key: "250216"
     builds_on:
-      - {id: R64, state: expected, why: "3D Gaussian Splatting의 가우시안에 2D 모델에서 증류한 특징을 함께 담는다."}
+      - {id: R64, state: confirmed, why: "3D Gaussian Splatting의 가우시안에 2D 모델에서 증류한 특징을 함께 담는다."}
   - id: X03
     short: "Reciprocal KD"
     title: "Reciprocal Teacher-Student Learning via Forward and Feedback Knowledge Distillation"
     venue: "IEEE TMM 2024"
     year: 2024
-    task: efficiency
+    threads: [light]
     keywords: ["지식 증류"]
     source: extra
     key: "250224"
@@ -821,7 +848,7 @@ papers:
     title: "InstKD: Towards Lightweight 3D Object Detection With Instance-Aware Knowledge Distillation"
     venue: "IEEE T-IV 2024"
     year: 2024
-    task: efficiency
+    threads: [light]
     keywords: ["지식 증류", "점 구름", "자율주행"]
     source: seminar
     key: "7be40d19"

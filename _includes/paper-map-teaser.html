@@ -1,25 +1,15 @@
-{% comment %} Notes 목록 위의 논문 계보 미리보기. 키워드별 계보를 차례로 보여 준다. 자료: _data/paper_map.yml {% endcomment %}
-{% assign map = site.data.paper_map %}
-{% if map.papers %}
-{% capture reviewed %}{% for p in map.papers %}{% if p.key %}{% for post in site.posts %}{% if post.path contains p.key %}{{ p.id }},{% endif %}{% endfor %}{% endif %}{% endfor %}{% endcapture %}
-<section class="pm-teaser" data-pm-teaser data-reviewed="{{ reviewed | strip | escape }}" data-map-url="{{ '/notes/map/' | relative_url }}" hidden aria-label="논문 계보 미리보기">
-  <div class="pm-teaser-head">
-    <div>
-      <p class="kicker"><span>논문 계보</span><span data-teaser-count></span></p>
-      <h2 class="pm-teaser-title" data-teaser-title></h2>
-    </div>
-    <a class="more" data-teaser-link href="{{ '/notes/map/' | relative_url }}">전체 계보 보기</a>
+{% comment %} Notes 목록 위의 논문 계보 미리보기. 리뷰한 논문이 둘 이상인 줄기를 차례로 보여 준다. {% endcomment %}
+{% if site.data.paper_map.threads %}
+<section class="lin-teaser" data-lineage-teaser data-map-url="{{ '/notes/map/' | relative_url }}" hidden aria-label="논문 계보 미리보기">
+  <div class="lin-teaser-side">
+    <p class="kicker"><span>논문 계보</span><span data-count></span></p>
+    <h2 data-title></h2>
+    <p class="lin-about" data-about></p>
+    <div class="filter-row" role="group" aria-label="보여 줄 줄기" data-tabs></div>
+    <p class="lin-teaser-links"><a class="more" data-link href="{{ '/notes/map/' | relative_url }}">이 줄기 자세히 보기</a><button type="button" class="link-button" data-pause hidden>자동 넘김 멈춤</button></p>
   </div>
-  <div class="pm-teaser-stage" data-teaser-stage>
-    <svg class="pm-lines" data-teaser-lines aria-hidden="true"></svg>
-    <div class="pm-teaser-cols" data-teaser-cols></div>
-  </div>
-  <div class="pm-teaser-foot">
-    <div class="filter-row" role="group" aria-label="보여 줄 계보" data-teaser-tabs></div>
-    <button type="button" class="link-button" data-teaser-pause hidden>멈춤</button>
-  </div>
-  <div class="pm-teaser-bar" aria-hidden="true"><i data-teaser-bar></i></div>
+  <div class="lin-teaser-stage" data-stage></div>
+  <div class="lin-bar" aria-hidden="true"><i data-bar></i></div>
 </section>
-<script type="application/json" id="pm-teaser-data">{{ map.papers | jsonify }}</script>
-<script defer src="{{ '/assets/js/paper-map-teaser.js' | relative_url }}"></script>
+{% include paper-lineage-data.html %}
 {% endif %}
