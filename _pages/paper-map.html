@@ -1,0 +1,61 @@
+---
+layout: site
+title: 논문 계보
+section: map
+wide: true
+permalink: /notes/map/
+description: "읽은 논문과 읽을 논문을 연도 순으로 놓고, 무엇이 무엇을 이어받았는지 정리한 지도."
+---
+{% assign map = site.data.paper_map %}
+{% assign years = map.papers | map: 'year' | uniq | sort %}
+<header class="page-head">
+  <a class="back" href="{{ '/notes/' | relative_url }}">Notes</a>
+  <h1>논문 계보</h1>
+  <p>읽은 논문과 읽을 논문을 발표 연도 순으로 놓았습니다. 선은 한 논문이 앞선 논문에서 무엇을 이어받았는지를 나타냅니다. 분야나 키워드를 고르면 그 갈래만 볼 수 있고, 논문을 누르면 앞뒤로 이어진 논문이 표시됩니다.</p>
+</header>
+<section class="pm" data-paper-map data-filtered="false" style="--pm-cols: {{ map.tasks.size }}">
+  <div class="library-tools" hidden data-control>
+    <label class="search"><span class="sr-only">논문 이름, 키워드, 학회 검색</span><input type="search" data-query placeholder="논문 이름 · 키워드 · 학회 검색" autocomplete="off"></label>
+    <div class="filter-row" role="group" aria-label="분야">
+      <button type="button" data-task-filter="" aria-pressed="true">전체</button>
+      {% for t in map.tasks %}<button type="button" data-task-filter="{{ t.id | escape }}" aria-pressed="false">{{ t.name | escape }}</button>{% endfor %}
+    </div>
+    <div class="filter-row pm-keywords" role="group" aria-label="키워드" data-keywords></div>
+    <div class="filter-row" role="group" aria-label="상태">
+      <button type="button" data-read-only aria-pressed="false">리뷰가 있는 논문만</button>
+    </div>
+  </div>
+  <div class="pm-meta">
+    <p class="count" data-count>{{ map.papers.size }}편</p>
+    <ul class="pm-legend" aria-label="표시 설명">
+      <li><span class="pm-node" data-state="read">리뷰 있음</span></li>
+      <li><span class="pm-node" data-state="seminar">세미나에서 다룸</span></li>
+      <li><span class="pm-node" data-state="plan">읽을 예정</span></li>
+      <li><svg width="34" height="10" aria-hidden="true"><path class="pm-line" d="M1 5H33"/></svg>읽고 확인한 연결</li>
+      <li><svg width="34" height="10" aria-hidden="true"><path class="pm-line is-expected" d="M1 5H33"/></svg>읽기 전 예상</li>
+    </ul>
+  </div>
+  <div class="pm-body" data-body>
+    <svg class="pm-lines" data-lines aria-hidden="true"></svg>
+    <div class="pm-head" aria-hidden="true"><span></span><div class="pm-cells">{% for t in map.tasks %}<span>{{ t.name | escape }}</span>{% endfor %}</div></div>
+    {% for y in years %}
+    <div class="pm-row" data-row>
+      <h2 class="pm-year">{{ y }}</h2>
+      <div class="pm-cells">
+        {% for t in map.tasks %}<div class="pm-cell">{% for p in map.papers %}{% if p.year == y and p.task == t.id %}
+          {% assign url = '' %}
+          {% if p.key %}{% for post in site.posts %}{% if post.path contains p.key %}{% assign url = post.url %}{% endif %}{% endfor %}{% endif %}
+          {% assign state = 'plan' %}{% if p.source == 'seminar' %}{% assign state = 'seminar' %}{% endif %}{% if url != '' %}{% assign state = 'read' %}{% endif %}
+          <button type="button" class="pm-node" id="{{ p.id | escape }}" data-node data-id="{{ p.id | escape }}" data-task="{{ p.task | escape }}" data-state="{{ state }}"{% if url != '' %} data-url="{{ url | relative_url }}"{% endif %} title="{{ p.title | escape }} ({{ p.venue | escape }})"><b>{{ p.short | escape }}</b><small>{{ t.name | escape }}</small></button>
+        {% endif %}{% endfor %}</div>{% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+    <div class="empty" data-no-match hidden><p>조건에 맞는 논문이 없습니다.</p><button type="button" class="link-button" data-clear>검색과 필터 지우기</button></div>
+  </div>
+  <aside class="pm-panel" data-panel hidden aria-live="polite"></aside>
+  <p class="pm-note">선은 전체 인용 관계가 아니라 리뷰를 쓰면서 근거와 함께 확인한 연결입니다. 아직 읽지 않은 논문의 분야와 키워드는 읽기 계획에 따른 것이고, 읽은 뒤에 고칩니다.</p>
+</section>
+<script type="application/json" id="pm-data">{{ map.papers | jsonify }}</script>
+<script type="application/json" id="pm-tasks">{{ map.tasks | jsonify }}</script>
+<script defer src="{{ '/assets/js/paper-map.js' | relative_url }}"></script>

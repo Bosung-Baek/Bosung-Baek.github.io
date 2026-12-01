@@ -32,7 +32,7 @@
       </nav>
     </div>
   </header>
-  <main class="wrap{% if page.workspace %} wide{% endif %}" id="main">{{ content }}</main>
+  <main class="wrap{% if page.workspace or page.wide %} wide{% endif %}" id="main">{{ content }}</main>
   <footer class="foot">
     <div class="wrap foot-in">
       <span>© {{ site.time | date: '%Y' }} {{ me.name | escape }} · Notes: <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></span>

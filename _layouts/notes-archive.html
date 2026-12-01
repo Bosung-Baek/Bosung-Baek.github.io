@@ -11,5 +11,7 @@ layout: site
 <header class="page-head">
   <h1>{{ page.title | escape }}</h1>
   <p>{{ introduction }}</p>
+  <a class="more" href="{{ '/notes/map/' | relative_url }}">논문 계보 보기</a>
 </header>
+{% if page.section != 'study' %}{% include paper-map-teaser.html %}{% endif %}
 {% include note-library.html group=page.section %}
