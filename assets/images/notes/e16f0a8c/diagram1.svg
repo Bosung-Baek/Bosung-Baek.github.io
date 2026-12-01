@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" role="img" aria-label="EWA splatting의 선형화와 Unscented Transform의 시그마 점 투영을 단계별로 비교한 그림">
+  <rect width="760" height="394" fill="#ffffff"/>
+  <text x="24.0" y="36.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#14161b">EWA splatting (3DGS)</text>
+  <text x="736.0" y="36.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#444b59">투영 함수를 근사한다</text>
+  <rect x="24.0" y="56.0" width="150.0" height="64.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="99.0" y="85.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">입자</text>
+  <text x="99.0" y="105.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">평균 μ, 공분산 Σ</text>
+  <path d="M174.0 88.0 L204.0 88.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M212.0 88.0 L204.0 84.0 L204.0 92.0 Z" fill="#6b7280"/>
+  <rect x="214.0" y="56.0" width="230.0" height="64.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="329.0" y="85.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">g를 μ에서 선형화</text>
+  <text x="329.0" y="105.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">Jacobian J (1차 Taylor 근사)</text>
+  <path d="M444.0 88.0 L474.0 88.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M482.0 88.0 L474.0 84.0 L474.0 92.0 Z" fill="#6b7280"/>
+  <rect x="484.0" y="56.0" width="252.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="610.0" y="85.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">Σ&#x27; = J W Σ Wᵀ Jᵀ</text>
+  <text x="610.0" y="105.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">2D 평균은 g(μ)</text>
+  <text x="380.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">카메라 모델마다 J를 새로 유도해야 하고, 왜곡이 클수록 오차가 커진다.</text>
+  <text x="380.0" y="170.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">투영이 하나의 함수여야 해서 rolling shutter처럼 시간에 따라 바뀌는 자세를 넣기 어렵다.</text>
+  <path d="M24.0 196.0 L736.0 196.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="24.0" y="236.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#14161b">Unscented Transform (3DGUT)</text>
+  <text x="736.0" y="236.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#1b46c9">입자를 근사한다</text>
+  <rect x="24.0" y="256.0" width="150.0" height="64.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="99.0" y="285.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">입자</text>
+  <text x="99.0" y="305.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">평균 μ, 공분산 Σ</text>
+  <path d="M174.0 288.0 L192.0 288.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M200.0 288.0 L192.0 284.0 L192.0 292.0 Z" fill="#6b7280"/>
+  <rect x="202.0" y="256.0" width="156.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="280.0" y="285.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">시그마 점 7개</text>
+  <text x="280.0" y="305.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">μ 와 μ ± 주축 3개</text>
+  <path d="M358.0 288.0 L376.0 288.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M384.0 288.0 L376.0 284.0 L376.0 292.0 Z" fill="#1b46c9"/>
+  <rect x="386.0" y="256.0" width="160.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="466.0" y="285.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">점마다 g 적용</text>
+  <text x="466.0" y="305.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">v = g(x), 근사 없음</text>
+  <path d="M546.0 288.0 L564.0 288.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M572.0 288.0 L564.0 284.0 L564.0 292.0 Z" fill="#1b46c9"/>
+  <rect x="574.0" y="256.0" width="162.0" height="64.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="655.0" y="285.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">2D 평균과 공분산</text>
+  <text x="655.0" y="305.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">가중합, 식 (9)·(10)</text>
+  <text x="380.0" y="348.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">g의 미분이 필요 없어 어떤 카메라 모델이든 같은 절차로 투영한다.</text>
+  <text x="380.0" y="370.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">점마다 다른 카메라 자세(외부 파라미터)를 쓰면 rolling shutter가 그대로 들어간다.</text>
+</svg>

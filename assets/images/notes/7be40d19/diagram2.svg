@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="같은 범주 쌍과 다른 범주 쌍의 관계를 서로 다른 경로로 교사에 맞추는 dual-pathway 관계 증류">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="24.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">한 프레임의 인스턴스 쌍</text>
+  <text x="336.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">쌍의 관계를 두 경로로 나눠 옮긴다</text>
+  <rect x="24.0" y="48.0" width="272.0" height="232.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <path d="M84.0 104.0 L224.0 96.0" stroke="#c9772b" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+  <path d="M84.0 104.0 L240.0 214.0" stroke="#c9772b" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+  <path d="M104.0 222.0 L224.0 96.0" stroke="#c9772b" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+  <path d="M104.0 222.0 L240.0 214.0" stroke="#c9772b" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+  <path d="M84.0 104.0 L104.0 222.0" stroke="#1b46c9" stroke-width="2.5" fill="none"/>
+  <path d="M224.0 96.0 L240.0 214.0" stroke="#1b46c9" stroke-width="2.5" fill="none"/>
+  <rect x="60.0" y="84.0" width="48.0" height="40.0" rx="6" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="84.0" y="109.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">객체 1</text>
+  <rect x="80.0" y="202.0" width="48.0" height="40.0" rx="6" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="104.0" y="227.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">객체 2</text>
+  <circle cx="224.0" cy="96.0" r="25" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="224.0" y="101.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">객체 3</text>
+  <circle cx="240.0" cy="214.0" r="25" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="240.0" y="219.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">객체 4</text>
+  <text x="36.0" y="70.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1b46c9">범주 1</text>
+  <text x="284.0" y="70.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#c9772b">범주 2</text>
+  <path d="M32.0 304.0 L68.0 304.0" stroke="#1b46c9" stroke-width="2.5" fill="none"/>
+  <text x="76.0" y="309.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">같은 범주끼리 (intra)</text>
+  <path d="M32.0 330.0 L68.0 330.0" stroke="#c9772b" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+  <text x="76.0" y="335.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">다른 범주끼리 (inter)</text>
+  <text x="24.0" y="372.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="start" fill="#444b59">쌍 (i, j)의 관계 = 두 인스턴스 특징의 내적 Vᵢᵀ · Vⱼ</text>
+  <rect x="336.0" y="64.0" width="110.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="391.0" y="93.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">학생의 관계</text>
+  <text x="391.0" y="113.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">intra 쌍만</text>
+  <path d="M446.0 96.0 L460.0 96.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M468.0 96.0 L460.0 92.0 L460.0 100.0 Z" fill="#6b7280"/>
+  <rect x="470.0" y="64.0" width="104.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="522.0" y="93.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">변환 블록</text>
+  <text x="522.0" y="113.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">MLP + BN</text>
+  <path d="M600.0 96.0 L585.0 96.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M577.0 96.0 L585.0 100.0 L585.0 92.0 Z" fill="#1b46c9"/>
+  <path d="M600.0 96.0 L615.0 96.0" stroke="#1b46c9" stroke-width="2" fill="none"/>
+  <path d="M623.0 96.0 L615.0 92.0 L615.0 100.0 Z" fill="#1b46c9"/>
+  <rect x="626.0" y="64.0" width="110.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="681.0" y="93.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">교사의 관계</text>
+  <text x="681.0" y="113.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">intra 쌍만</text>
+  <text x="600.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1b46c9">맞추는 손실</text>
+  <rect x="336.0" y="196.0" width="110.0" height="64.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="391.0" y="225.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">학생의 관계</text>
+  <text x="391.0" y="245.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">inter 쌍만</text>
+  <path d="M446.0 228.0 L460.0 228.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M468.0 228.0 L460.0 224.0 L460.0 232.0 Z" fill="#6b7280"/>
+  <rect x="470.0" y="196.0" width="104.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="522.0" y="225.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">변환 블록</text>
+  <text x="522.0" y="245.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">MLP + BN</text>
+  <path d="M600.0 228.0 L585.0 228.0" stroke="#c9772b" stroke-width="2" fill="none"/>
+  <path d="M577.0 228.0 L585.0 232.0 L585.0 224.0 Z" fill="#c9772b"/>
+  <path d="M600.0 228.0 L615.0 228.0" stroke="#c9772b" stroke-width="2" fill="none"/>
+  <path d="M623.0 228.0 L615.0 224.0 L615.0 232.0 Z" fill="#c9772b"/>
+  <rect x="626.0" y="196.0" width="110.0" height="64.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="681.0" y="225.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">교사의 관계</text>
+  <text x="681.0" y="245.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">inter 쌍만</text>
+  <text x="600.0" y="280.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#c9772b">맞추는 손실</text>
+  <text x="336.0" y="56.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#1b46c9">같은 범주 경로</text>
+  <text x="336.0" y="188.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#c9772b">다른 범주 경로</text>
+  <rect x="336.0" y="316.0" width="400.0" height="44.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="536.0" y="343.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">두 경로의 맞추는 손실이 관계 증류 손실 L_RELA</text>
+</svg>

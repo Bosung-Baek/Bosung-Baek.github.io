@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 312" width="760" height="312" role="img" aria-label="SAM 3의 네 단계 학습: PE 사전학습, 검출기 사전학습, 검출기 미세조정, 트래커 학습">
+  <rect width="760" height="312" fill="#ffffff"/>
+  <rect x="20.0" y="20.0" width="168.0" height="196.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="20.0" y="20.0" width="168.0" height="58.0" rx="8" fill="#1b46c9"/>
+  <text x="104.0" y="43.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">1단계</text>
+  <text x="104.0" y="66.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff">PE 사전학습</text>
+  <text x="104.0" y="108.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">이미지-텍스트 54억 쌍</text>
+  <text x="104.0" y="134.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">비전 인코더 450M</text>
+  <text x="104.0" y="160.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">텍스트 인코더 300M</text>
+  <text x="104.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">두 인코더를 정렬해 학습</text>
+  <rect x="20.0" y="232.0" width="168.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="104.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#14161b">넓은 개념 범위</text>
+  <rect x="204.0" y="20.0" width="168.0" height="196.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="204.0" y="20.0" width="168.0" height="58.0" rx="8" fill="#1b46c9"/>
+  <text x="288.0" y="43.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">2단계</text>
+  <text x="288.0" y="66.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff">검출기 사전학습</text>
+  <text x="288.0" y="108.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">HQ + SYN + EXT</text>
+  <text x="288.0" y="134.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">+ 영상 프레임</text>
+  <text x="288.0" y="160.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">인코더도 함께 학습</text>
+  <text x="288.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">약 95k iter</text>
+  <rect x="204.0" y="232.0" width="168.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="288.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#14161b">열린 어휘 검출·분할</text>
+  <path d="M189.0 140.0 L196.0 140.0" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M203.0 140.0 L196.0 136.5 L196.0 143.5 Z" fill="#6b7280"/>
+  <rect x="388.0" y="20.0" width="168.0" height="196.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="388.0" y="20.0" width="168.0" height="58.0" rx="8" fill="#1b46c9"/>
+  <text x="472.0" y="43.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">3단계</text>
+  <text x="472.0" y="66.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff">검출기 미세조정</text>
+  <text x="472.0" y="108.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">SYN 제외, 검증된 데이터</text>
+  <text x="472.0" y="134.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">presence token 도입</text>
+  <text x="472.0" y="160.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">예시·클릭 상호작용</text>
+  <text x="472.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">약 5k iter</text>
+  <rect x="388.0" y="232.0" width="168.0" height="40.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="472.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#14161b">정밀도와 상호작용</text>
+  <path d="M373.0 140.0 L380.0 140.0" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M387.0 140.0 L380.0 136.5 L380.0 143.5 Z" fill="#6b7280"/>
+  <rect x="572.0" y="20.0" width="168.0" height="196.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <rect x="572.0" y="20.0" width="168.0" height="58.0" rx="8" fill="#14161b"/>
+  <text x="656.0" y="43.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">4단계</text>
+  <text x="656.0" y="66.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff">트래커 학습</text>
+  <text x="656.0" y="108.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">backbone 고정</text>
+  <text x="656.0" y="134.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">영상 단위 데이터</text>
+  <text x="656.0" y="160.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">약 190k iter</text>
+  <rect x="572.0" y="232.0" width="168.0" height="40.0" rx="8" fill="#f5f5f1" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="656.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#14161b">시간 축 추적</text>
+  <path d="M557.0 140.0 L564.0 140.0" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M571.0 140.0 L564.0 136.5 L564.0 143.5 Z" fill="#6b7280"/>
+  <text x="380.0" y="298.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">아래 칸은 각 단계가 더하는 능력 · 4단계만 인코더를 고정하고 트래커를 학습한다</text>
+</svg>

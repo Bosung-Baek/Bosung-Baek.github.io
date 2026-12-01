@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" width="760" height="352" role="img" aria-label="GauPF, GauCF, GauTF 세 함수의 입력과 출력">
+  <rect width="760" height="352" fill="#ffffff"/>
+  <text x="265.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#444b59">입력</text>
+  <text x="475.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#444b59">함수</text>
+  <text x="653.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#444b59">출력</text>
+  <text x="24.0" y="82.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">기하</text>
+  <text x="24.0" y="102.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">어디에 있는가</text>
+  <rect x="150.0" y="52.0" width="230.0" height="64.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="265.0" y="81.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">공간의 임의 점 qⱼ</text>
+  <text x="265.0" y="101.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">3DGS 주변에서 뽑은 질의 점</text>
+  <path d="M380.0 84.0 L410.0 84.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M418.0 84.0 L410.0 80.0 L410.0 88.0 Z" fill="#6b7280"/>
+  <rect x="420.0" y="52.0" width="110.0" height="64.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="475.0" y="89.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">GauPF</text>
+  <path d="M530.0 84.0 L560.0 84.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M568.0 84.0 L560.0 80.0 L560.0 88.0 Z" fill="#6b7280"/>
+  <rect x="570.0" y="52.0" width="166.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="653.0" y="81.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">확률 pⱼ</text>
+  <text x="653.0" y="101.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">가우시안 중심일 확률, 0~1</text>
+  <text x="24.0" y="172.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">색</text>
+  <text x="24.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">어떤 색인가</text>
+  <rect x="150.0" y="142.0" width="230.0" height="64.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="265.0" y="171.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">가우시안 중심 σᵢ</text>
+  <text x="265.0" y="191.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">이미 정해진 위치</text>
+  <path d="M380.0 174.0 L410.0 174.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M418.0 174.0 L410.0 170.0 L410.0 178.0 Z" fill="#6b7280"/>
+  <rect x="420.0" y="142.0" width="110.0" height="64.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="475.0" y="179.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">GauCF</text>
+  <path d="M530.0 174.0 L560.0 174.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M568.0 174.0 L560.0 170.0 L560.0 178.0 Z" fill="#6b7280"/>
+  <rect x="570.0" y="142.0" width="166.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="653.0" y="171.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">색 cᵢ</text>
+  <text x="653.0" y="191.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">3차원 값</text>
+  <text x="24.0" y="262.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">변환</text>
+  <text x="24.0" y="282.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">어떤 모양인가</text>
+  <rect x="150.0" y="232.0" width="230.0" height="64.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="265.0" y="261.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">가우시안 중심 σᵢ</text>
+  <text x="265.0" y="281.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">이미 정해진 위치</text>
+  <path d="M380.0 264.0 L410.0 264.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M418.0 264.0 L410.0 260.0 L410.0 268.0 Z" fill="#6b7280"/>
+  <rect x="420.0" y="232.0" width="110.0" height="64.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="475.0" y="269.8" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">GauTF</text>
+  <path d="M530.0 264.0 L560.0 264.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M568.0 264.0 L560.0 260.0 L560.0 268.0 Z" fill="#6b7280"/>
+  <rect x="570.0" y="232.0" width="166.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="653.0" y="261.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">rᵢ · sᵢ · oᵢ</text>
+  <text x="653.0" y="281.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">회전 · 크기 · 불투명도</text>
+  <text x="380.0" y="330.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">GauPF만 공간 전체를 질의한다. GauCF와 GauTF는 기하가 정해진 뒤 그 중심에서만 값을 낸다.</text>
+</svg>

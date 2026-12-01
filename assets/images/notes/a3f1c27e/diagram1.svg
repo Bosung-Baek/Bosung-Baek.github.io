@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="760" height="356" role="img" aria-label="HAT의 세 장치 (S)W-MSA, CAB, OCA가 각각 정보를 가져오는 범위">
+  <rect width="760" height="356" fill="#ffffff"/>
+  <text x="130.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">(S)W-MSA</text>
+  <text x="130.0" y="58.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">창 안의 self-attention</text>
+  <text x="380.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">CAB</text>
+  <text x="380.0" y="58.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">합성곱 + 채널 attention</text>
+  <text x="630.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">OCA</text>
+  <text x="630.0" y="58.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">겹친 창의 cross-attention</text>
+  <rect x="40.0" y="84.0" width="180.0" height="180.0" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M100.0 84.0 L100.0 264.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <path d="M40.0 144.0 L220.0 144.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <path d="M160.0 84.0 L160.0 264.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <path d="M40.0 204.0 L220.0 204.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <rect x="100.0" y="144.0" width="60.0" height="60.0" rx="2" fill="#edf1fd" stroke="#1b46c9" stroke-width="2"/>
+  <circle cx="130.0" cy="174.0" r="5" fill="#1b46c9"/>
+  <text x="130.0" y="292.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#14161b">같은 창 M × M 안의 픽셀끼리만</text>
+  <text x="130.0" y="314.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">블록 사이사이에 창을 절반만큼 민다</text>
+  <rect x="290.0" y="84.0" width="180.0" height="180.0" rx="4" fill="#fdf3e7" stroke="#c9772b" stroke-width="2"/>
+  <path d="M350.0 84.0 L350.0 264.0" stroke="#e6cfb4" stroke-width="1.0" fill="none"/>
+  <path d="M290.0 144.0 L470.0 144.0" stroke="#e6cfb4" stroke-width="1.0" fill="none"/>
+  <path d="M410.0 84.0 L410.0 264.0" stroke="#e6cfb4" stroke-width="1.0" fill="none"/>
+  <path d="M290.0 204.0 L470.0 204.0" stroke="#e6cfb4" stroke-width="1.0" fill="none"/>
+  <rect x="366.0" y="160.0" width="28.0" height="28.0" rx="2" fill="#ffffff" stroke="#c9772b" stroke-width="1.5"/>
+  <circle cx="380.0" cy="174.0" r="5" fill="#c9772b"/>
+  <text x="380.0" y="110.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#8a4f17">전역 풀링</text>
+  <text x="380.0" y="212.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#8a4f17">합성곱 2개</text>
+  <text x="380.0" y="292.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#14161b">채널 가중치를 특징 전체에서</text>
+  <text x="380.0" y="314.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#14161b">전역 풀링(global pooling)으로 구한다</text>
+  <rect x="540.0" y="84.0" width="180.0" height="180.0" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <path d="M600.0 84.0 L600.0 264.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <path d="M540.0 144.0 L720.0 144.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <path d="M660.0 84.0 L660.0 264.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <path d="M540.0 204.0 L720.0 204.0" stroke="#c9cbc4" stroke-width="1.0" fill="none"/>
+  <rect x="585.0" y="129.0" width="90.0" height="90.0" rx="2" fill="#fdf3e7" stroke="#c9772b" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="600.0" y="144.0" width="60.0" height="60.0" rx="2" fill="#edf1fd" stroke="#1b46c9" stroke-width="2"/>
+  <circle cx="630.0" cy="174.0" r="5" fill="#1b46c9"/>
+  <text x="630.0" y="292.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#14161b">query는 M × M 창 (파랑)</text>
+  <text x="630.0" y="314.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#14161b">key·value는 (1 + γ)M 창 (주황)</text>
+  <path d="M265.0 24.0 L265.0 320.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <path d="M515.0 24.0 L515.0 320.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="380.0" y="344.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">회색 선은 창의 경계. 세 장치가 정보를 가져오는 범위가 서로 다르다</text>
+</svg>

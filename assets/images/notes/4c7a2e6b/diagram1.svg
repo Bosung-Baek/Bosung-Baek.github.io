@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="query 하나가 인식과 위치를 함께 판단하는 방식과, presence token으로 둘을 나눠 곱하는 SAM 3의 방식 비교">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="180.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">query 하나가 둘 다 판단</text>
+  <text x="180.0" y="56.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">일반적인 DETR 계열의 분류</text>
+  <rect x="80.0" y="80.0" width="200.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="180.0" y="108.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">object query qᵢ</text>
+  <path d="M180.0 126.0 L180.0 158.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M180.0 166.0 L184.0 158.0 L176.0 158.0 Z" fill="#6b7280"/>
+  <rect x="50.0" y="168.0" width="260.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="180.0" y="197.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">p(qᵢ 일치)</text>
+  <text x="180.0" y="217.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">무엇인가 + 어디인가를 한 점수로</text>
+  <text x="180.0" y="270.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">NP가 없는 이미지에서는</text>
+  <text x="180.0" y="290.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">모든 query 점수를 negative로 학습</text>
+  <text x="180.0" y="340.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">전역 문맥과 국소 위치를</text>
+  <text x="180.0" y="360.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">같은 query가 함께 떠맡는다</text>
+  <path d="M360.0 20.0 L360.0 380.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="560.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">SAM 3: 둘로 나눠 곱한다</text>
+  <text x="560.0" y="56.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">p(qᵢ 일치) = p(qᵢ 일치 | NP 있음) · p(NP 있음)</text>
+  <rect x="384.0" y="80.0" width="164.0" height="46.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="466.0" y="108.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">presence token</text>
+  <rect x="572.0" y="80.0" width="164.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="654.0" y="108.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">object query qᵢ</text>
+  <path d="M466.0 126.0 L466.0 158.0" stroke="#c9772b" stroke-width="1.5" fill="none"/>
+  <path d="M466.0 166.0 L470.0 158.0 L462.0 158.0 Z" fill="#c9772b"/>
+  <path d="M654.0 126.0 L654.0 158.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M654.0 166.0 L658.0 158.0 L650.0 158.0 Z" fill="#1b46c9"/>
+  <rect x="384.0" y="168.0" width="164.0" height="64.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="466.0" y="197.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">p(NP 있음)</text>
+  <text x="466.0" y="217.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">전역 · 모든 query 공유</text>
+  <rect x="572.0" y="168.0" width="164.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="654.0" y="197.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">p(qᵢ 일치 | NP 있음)</text>
+  <text x="654.0" y="217.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">국소 · query마다</text>
+  <path d="M466.0 232.0 L466.0 262.0" stroke="#c9772b" stroke-width="1.5" fill="none"/>
+  <path d="M466.0 262.0 L532.0 262.0" stroke="#c9772b" stroke-width="1.5" fill="none"/>
+  <path d="M540.0 262.0 L532.0 258.0 L532.0 266.0 Z" fill="#c9772b"/>
+  <path d="M654.0 232.0 L654.0 262.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M654.0 262.0 L588.0 262.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M580.0 262.0 L588.0 266.0 L588.0 258.0 Z" fill="#1b46c9"/>
+  <circle cx="560.0" cy="262.0" r="16" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="560.0" y="268.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#14161b">×</text>
+  <path d="M560.0 278.0 L560.0 292.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M560.0 300.0 L564.0 292.0 L556.0 292.0 Z" fill="#6b7280"/>
+  <rect x="470.0" y="302.0" width="180.0" height="40.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="560.0" y="327.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">최종 점수</text>
+  <text x="560.0" y="368.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">NP가 없는 이미지: presence만 학습하고</text>
+  <text x="560.0" y="388.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">query 점수에는 loss를 주지 않는다</text>
+</svg>

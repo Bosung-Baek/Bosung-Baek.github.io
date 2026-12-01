@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-label="cgF1이 위치 지표 pmF1과 인식 지표 IL_MCC의 곱으로 만들어지는 과정">
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text x="380.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">cgF₁ = 100 × pmF₁ × IL_MCC</text>
+  <rect x="24.0" y="52.0" width="300.0" height="58.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="174.0" y="78.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">pmF₁ · 위치</text>
+  <text x="174.0" y="98.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">개념이 실제로 있는 쌍에서만 계산</text>
+  <rect x="436.0" y="52.0" width="300.0" height="58.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="586.0" y="78.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">IL_MCC · 인식</text>
+  <text x="586.0" y="98.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">없는 개념을 포함한 모든 쌍에서 계산</text>
+  <text x="380.0" y="90.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14161b">×</text>
+  <text x="174.0" y="142.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">예측 마스크와 정답 마스크를 짝짓고</text>
+  <text x="174.0" y="162.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">IoU가 기준을 넘으면 TP, 아니면 FP</text>
+  <text x="174.0" y="182.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">짝 없는 정답은 FN</text>
+  <rect x="54.0" y="204.0" width="240.0" height="84.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="174.0" y="232.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">전체 TP·FP·FN으로 F₁ 하나 (micro)</text>
+  <text x="174.0" y="254.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#14161b">IoU 기준 0.5 ~ 0.95, 열 개를 평균</text>
+  <text x="174.0" y="276.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">범위 0 ~ 1</text>
+  <text x="586.0" y="142.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">쌍 하나가 한 표본 · 마스크를 하나라도 냈는가</text>
+  <text x="555.0" y="168.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">마스크 냄</text>
+  <text x="665.0" y="168.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">안 냄</text>
+  <text x="490.0" y="201.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">개념 있음</text>
+  <text x="490.0" y="241.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">개념 없음</text>
+  <rect x="500.0" y="176.0" width="106.0" height="36.0" rx="6" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="553.0" y="199.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">IL_TP</text>
+  <rect x="610.0" y="176.0" width="106.0" height="36.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="663.0" y="199.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">IL_FN</text>
+  <rect x="500.0" y="216.0" width="106.0" height="36.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="553.0" y="239.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">IL_FP</text>
+  <rect x="610.0" y="216.0" width="106.0" height="36.0" rx="6" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="663.0" y="239.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">IL_TN</text>
+  <text x="586.0" y="284.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">신뢰도 0.5를 넘는 예측만 센다 · 범위 −1 ~ 1</text>
+  <path d="M24.0 312.0 L736.0 312.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="380.0" y="344.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">예: SAM 3, SA-Co/Gold (논문 Table 9d)</text>
+  <rect x="120.0" y="362.0" width="130.0" height="44.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="185.0" y="389.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">pmF₁ 65.9</text>
+  <text x="280.0" y="390.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#14161b">×</text>
+  <rect x="310.0" y="362.0" width="150.0" height="44.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="385.0" y="389.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">IL_MCC 0.82</text>
+  <path d="M470.0 384.0 L498.0 384.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M506.0 384.0 L498.0 380.0 L498.0 388.0 Z" fill="#6b7280"/>
+  <rect x="510.0" y="362.0" width="130.0" height="44.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="575.0" y="389.4" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">cgF₁ 54.0</text>
+</svg>

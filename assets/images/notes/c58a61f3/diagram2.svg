@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 462" width="760" height="462" role="img" aria-label="질의 점 하나가 triplane을 거쳐 확률, 색, 변환으로 바뀌는 과정">
+  <rect width="760" height="462" fill="#ffffff"/>
+  <rect x="60.0" y="20.0" width="160.0" height="56.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="140.0" y="45.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">잠재 벡터 z</text>
+  <text x="140.0" y="65.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">3DGS 하나가 벡터 하나</text>
+  <path d="M220.0 48.0 L250.0 48.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M258.0 48.0 L250.0 44.0 L250.0 52.0 Z" fill="#6b7280"/>
+  <rect x="260.0" y="20.0" width="180.0" height="56.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="350.0" y="45.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">triplane decoder</text>
+  <text x="350.0" y="65.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">z를 특징 평면으로 푼다</text>
+  <rect x="560.0" y="20.0" width="160.0" height="56.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="640.0" y="45.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">질의 점 qⱼ</text>
+  <text x="640.0" y="65.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">3차원 좌표</text>
+  <rect x="60.0" y="112.0" width="660.0" height="104.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="76.0" y="134.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">triplane t · 좌표축에 맞춘 특징 평면 3장</text>
+  <path d="M350.0 76.0 L350.0 102.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M350.0 110.0 L354.0 102.0 L346.0 102.0 Z" fill="#6b7280"/>
+  <path d="M640.0 76.0 L640.0 102.0" stroke="#c9772b" stroke-width="2" fill="none"/>
+  <path d="M640.0 110.0 L644.0 102.0 L636.0 102.0 Z" fill="#c9772b"/>
+  <text x="628.0" y="98.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">세 평면에 투영</text>
+  <rect x="80.0" y="148.0" width="190.0" height="54.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="175.0" y="172.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">XY 평면</text>
+  <text x="175.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">H × W × C</text>
+  <path d="M175.0 216.0 L175.0 256.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M175.0 264.0 L179.0 256.0 L171.0 256.0 Z" fill="#6b7280"/>
+  <rect x="285.0" y="148.0" width="190.0" height="54.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="380.0" y="172.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">XZ 평면</text>
+  <text x="380.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">H × W × C</text>
+  <path d="M380.0 216.0 L380.0 256.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M380.0 264.0 L384.0 256.0 L376.0 256.0 Z" fill="#6b7280"/>
+  <rect x="490.0" y="148.0" width="190.0" height="54.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="585.0" y="172.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">YZ 평면</text>
+  <text x="585.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">H × W × C</text>
+  <path d="M585.0 216.0 L585.0 256.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M585.0 264.0 L589.0 256.0 L581.0 256.0 Z" fill="#6b7280"/>
+  <text x="277.0" y="245.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">투영된 위치의 특징을 보간</text>
+  <rect x="80.0" y="266.0" width="600.0" height="52.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="380.0" y="289.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">특징 fⱼ</text>
+  <text x="380.0" y="309.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">세 평면에서 읽은 특징을 이어 붙인 것</text>
+  <path d="M175.0 318.0 L175.0 346.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M175.0 354.0 L179.0 346.0 L171.0 346.0 Z" fill="#6b7280"/>
+  <rect x="80.0" y="356.0" width="190.0" height="60.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="175.0" y="383.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">GauPF 예측기</text>
+  <text x="175.0" y="403.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">중심일 확률</text>
+  <path d="M380.0 318.0 L380.0 346.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M380.0 354.0 L384.0 346.0 L376.0 346.0 Z" fill="#6b7280"/>
+  <rect x="285.0" y="356.0" width="190.0" height="60.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="380.0" y="383.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">GauCF 예측기</text>
+  <text x="380.0" y="403.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">색</text>
+  <path d="M585.0 318.0 L585.0 346.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M585.0 354.0 L589.0 346.0 L581.0 346.0 Z" fill="#6b7280"/>
+  <rect x="490.0" y="356.0" width="190.0" height="60.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="585.0" y="383.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">GauTF 예측기</text>
+  <text x="585.0" y="403.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">회전 · 크기 · 불투명도</text>
+  <text x="380.0" y="444.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">학습 때는 세 출력을 원래 3DGS에서 만든 정답과 L1 손실로 맞춘다 (식 7).</text>
+</svg>

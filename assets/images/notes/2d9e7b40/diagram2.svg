@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="30,000회 학습 가운데 마스크 학습, 가지치기, 미세조정이 놓이는 위치">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="40.0" y="28.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#14161b">학습 30,000회 가운데 마스크를 배우는 구간은 500회다</text>
+  <text x="40.0" y="62.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">0</text>
+  <text x="479.0" y="62.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">19,500</text>
+  <text x="496.3" y="62.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">20,000</text>
+  <text x="720.0" y="62.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">30,000</text>
+  <rect x="40.0" y="72.0" width="442.0" height="46.0" rx="6" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="261.0" y="92.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">densification 단계</text>
+  <text x="261.0" y="110.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">원래 3DGS처럼 가우시안을 늘리며 장면을 맞춘다</text>
+  <rect x="482.0" y="72.0" width="11.3" height="46.0" rx="2" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <rect x="493.3" y="72.0" width="226.7" height="46.0" rx="6" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="606.7" y="92.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">가지친 모델 미세조정</text>
+  <text x="606.7" y="110.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">3DGS 설정 그대로 30,000회까지</text>
+  <path d="M482.0 118.0 L40.0 168.0" stroke="#1b46c9" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+  <path d="M493.3 118.0 L360.0 168.0" stroke="#1b46c9" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+  <rect x="40.0" y="168.0" width="320.0" height="122.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="56.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#14161b">마스크 학습 · 19,500 ~ 20,000회</text>
+  <text x="56.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">· 가우시안마다 실수 마스크 mᵢ를 학습</text>
+  <text x="56.0" y="238.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">· 중요도 점수 Sᵢ는 20회마다 다시 계산</text>
+  <text x="56.0" y="260.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">· 손실에 마스크의 L1 항을 더함</text>
+  <text x="56.0" y="280.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">  (계수 5e-4, τ = 0.5)</text>
+  <path d="M360.0 229.0 L382.0 229.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M390.0 229.0 L382.0 225.0 L382.0 233.0 Z" fill="#6b7280"/>
+  <rect x="392.0" y="168.0" width="168.0" height="122.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="476.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">가지치기 한 번</text>
+  <text x="476.0" y="222.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">20,000회에</text>
+  <text x="476.0" y="244.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">마스크 값이 0인</text>
+  <text x="476.0" y="266.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">가우시안을 지움</text>
+  <path d="M560.0 229.0 L582.0 229.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M590.0 229.0 L582.0 225.0 L582.0 233.0 Z" fill="#6b7280"/>
+  <rect x="592.0" y="168.0" width="128.0" height="122.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="656.0" y="192.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">미세조정</text>
+  <text x="656.0" y="222.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">남은 가우시안만</text>
+  <text x="656.0" y="244.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">30,000회까지</text>
+  <text x="656.0" y="266.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">3DGS 설정대로</text>
+  <text x="40.0" y="316.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">전체 반복 수는 원래 3DGS와 같다. 가지친 뒤에는 가우시안이 줄어 남은 학습이 빨라진다.</text>
+</svg>

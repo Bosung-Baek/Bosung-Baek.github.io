@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" width="760" height="392" role="img" aria-label="3DGS, 3DGRT, 3DGUT가 입자 선택, 순서, 응답 평가를 각각 어떻게 하는지 비교한 표">
+  <rect width="760" height="392" fill="#ffffff"/>
+  <text x="291.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">3DGS</text>
+  <text x="291.0" y="54.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">rasterization</text>
+  <text x="471.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">3DGRT</text>
+  <text x="471.0" y="54.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">ray tracing</text>
+  <text x="651.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#1b46c9">3DGUT</text>
+  <text x="651.0" y="54.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">Ours (sorted)</text>
+  <text x="24.0" y="104.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#14161b">① 어느 입자가</text>
+  <text x="24.0" y="124.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#14161b">어느 픽셀에 닿는가</text>
+  <rect x="206.0" y="72.0" width="170.0" height="76.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="291.0" y="107.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">2D conic + 타일</text>
+  <text x="291.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">EWA(선형화)로 투영</text>
+  <rect x="386.0" y="72.0" width="170.0" height="76.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="471.0" y="107.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">ray tracing</text>
+  <text x="471.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">가속 구조에서 hit 수집</text>
+  <rect x="566.0" y="72.0" width="170.0" height="76.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="651.0" y="107.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">2D conic + 타일</text>
+  <text x="651.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">UT(시그마 점)로 투영</text>
+  <text x="24.0" y="196.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#14161b">② 입자를 어떤</text>
+  <text x="24.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#14161b">순서로 합치는가</text>
+  <rect x="206.0" y="164.0" width="170.0" height="76.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="291.0" y="199.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">타일마다 정렬</text>
+  <text x="291.0" y="219.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">타일 안 픽셀이 순서 공유</text>
+  <rect x="386.0" y="164.0" width="170.0" height="76.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="471.0" y="199.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">ray마다 정확한 순서</text>
+  <text x="471.0" y="219.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">최대 응답점까지의 거리순</text>
+  <rect x="566.0" y="164.0" width="170.0" height="76.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="651.0" y="199.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">ray마다 근사한 순서</text>
+  <text x="651.0" y="219.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">MLAB k-buffer, k = 16</text>
+  <text x="24.0" y="288.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#14161b">③ 응답을 어디서</text>
+  <text x="24.0" y="308.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#14161b">평가하는가</text>
+  <rect x="206.0" y="256.0" width="170.0" height="76.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="291.0" y="291.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">2D에서 평가</text>
+  <text x="291.0" y="311.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">투영된 conic 위</text>
+  <rect x="386.0" y="256.0" width="170.0" height="76.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="471.0" y="291.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">3D에서 평가</text>
+  <text x="471.0" y="311.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">ray 위 최대 응답점</text>
+  <rect x="566.0" y="256.0" width="170.0" height="76.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="651.0" y="291.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#14161b">3D에서 평가</text>
+  <text x="651.0" y="311.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">ray 위 최대 응답점</text>
+  <text x="380.0" y="358.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">①은 rasterization에 남기고(그래서 빠르다), ②와 ③을 3DGRT의 방식에 맞췄다.</text>
+  <text x="380.0" y="380.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">정렬을 뺀 변형 Ours는 ①과 ③만 바꾼 것이다.</text>
+</svg>

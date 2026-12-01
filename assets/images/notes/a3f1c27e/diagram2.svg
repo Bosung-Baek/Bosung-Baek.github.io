@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-label="창 안의 self-attention과 겹친 cross-attention에서 query, key, value가 나오는 창의 크기 비교">
+  <rect width="760" height="372" fill="#ffffff"/>
+  <text x="190.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">(S)W-MSA</text>
+  <text x="190.0" y="58.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">Q, K, V가 모두 같은 창에서 나온다</text>
+  <rect x="212.0" y="108.0" width="96.0" height="96.0" rx="2" fill="#edf1fd" stroke="#1b46c9" stroke-width="2"/>
+  <text x="260.0" y="161.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">16 × 16</text>
+  <text x="198.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#14161b">query · key · value</text>
+  <text x="198.0" y="170.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#444b59">16 × 16 = 256 토큰</text>
+  <path d="M260.0 206.0 L260.0 248.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M260.0 256.0 L264.0 248.0 L256.0 248.0 Z" fill="#6b7280"/>
+  <rect x="156.0" y="258.0" width="208.0" height="56.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="260.0" y="283.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">가중치 256 × 256</text>
+  <text x="260.0" y="303.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">창 하나의 attention 행렬</text>
+  <path d="M380.0 20.0 L380.0 322.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="570.0" y="34.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#14161b">OCA</text>
+  <text x="570.0" y="58.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#444b59">Q는 창에서, K·V는 더 큰 창에서 나온다</text>
+  <rect x="574.0" y="84.0" width="144.0" height="144.0" rx="2" fill="#fdf3e7" stroke="#c9772b" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="598.0" y="108.0" width="96.0" height="96.0" rx="2" fill="#edf1fd" stroke="#1b46c9" stroke-width="2"/>
+  <text x="646.0" y="161.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">16 × 16</text>
+  <text x="562.0" y="104.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#8a4f17">key · value</text>
+  <text x="562.0" y="126.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#444b59">24 × 24 = 576 토큰</text>
+  <text x="562.0" y="164.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#1b46c9">query</text>
+  <text x="562.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" font-weight="400" text-anchor="end" fill="#444b59">16 × 16 = 256 토큰</text>
+  <path d="M646.0 230.0 L646.0 248.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M646.0 256.0 L650.0 248.0 L642.0 248.0 Z" fill="#6b7280"/>
+  <rect x="542.0" y="258.0" width="208.0" height="56.0" rx="8" fill="#fdf3e7" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="646.0" y="283.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">가중치 256 × 576</text>
+  <text x="646.0" y="303.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">query 하나가 보는 값이 2.25배</text>
+  <text x="380.0" y="350.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">M = 16, γ = 0.5일 때 Mₒ = (1 + γ) × M = 24. 창을 Mₒ 크기로, M 간격으로 잘라 이웃 창과 겹친다</text>
+</svg>
