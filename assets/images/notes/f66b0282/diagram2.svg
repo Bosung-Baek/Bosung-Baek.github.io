@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="같은 질문이 장면에 따라 ill-posed, degenerate, 쓸 수 있는 질문이 되는 세 경우">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="380.0" y="28.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">질문: What color is the cube to the right of the sphere?</text>
+  <text x="130.0" y="64.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#c9772b">ill-posed</text>
+  <rect x="16.0" y="78.0" width="228.0" height="150.0" rx="8" fill="#ffffff" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="28.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">왼쪽</text>
+  <text x="232.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">오른쪽</text>
+  <text x="130.0" y="256.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">구 오른쪽에 큐브가 여럿</text>
+  <text x="130.0" y="280.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">어느 큐브인지 정해지지 않는다</text>
+  <text x="380.0" y="64.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#c9772b">degenerate</text>
+  <rect x="266.0" y="78.0" width="228.0" height="150.0" rx="8" fill="#ffffff" stroke="#c9772b" stroke-width="1.5"/>
+  <text x="278.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">왼쪽</text>
+  <text x="482.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">오른쪽</text>
+  <text x="380.0" y="256.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">장면에 큐브가 하나뿐</text>
+  <text x="380.0" y="280.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">&#x27;구 오른쪽&#x27;을 풀지 않아도 된다</text>
+  <text x="630.0" y="64.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1b46c9">쓸 수 있는 질문</text>
+  <rect x="516.0" y="78.0" width="228.0" height="150.0" rx="8" fill="#ffffff" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="528.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">왼쪽</text>
+  <text x="732.0" y="216.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#444b59">오른쪽</text>
+  <text x="630.0" y="256.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">오른쪽 큐브는 하나, 큐브는 둘</text>
+  <text x="630.0" y="280.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">관계를 풀어야 답이 정해진다</text>
+  <circle cx="72.0" cy="150.0" r="20" fill="#f5f5f1" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="72.0" y="155.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">구</text>
+  <rect x="128.0" y="104.0" width="44.0" height="36.0" rx="4" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="150.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">큐브</text>
+  <rect x="176.0" y="154.0" width="44.0" height="36.0" rx="4" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="198.0" y="177.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">큐브</text>
+  <circle cx="326.0" cy="150.0" r="20" fill="#f5f5f1" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="326.0" y="155.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">구</text>
+  <rect x="408.0" y="132.0" width="44.0" height="36.0" rx="4" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="430.0" y="155.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">큐브</text>
+  <rect x="536.0" y="132.0" width="44.0" height="36.0" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="558.0" y="155.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">큐브</text>
+  <circle cx="630.0" cy="150.0" r="20" fill="#f5f5f1" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="630.0" y="155.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">구</text>
+  <rect x="680.0" y="132.0" width="44.0" height="36.0" rx="4" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="702.0" y="155.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">큐브</text>
+  <text x="380.0" y="314.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">앞의 둘은 논문이 든 경우이고, 셋째는 두 정의를 모두 피한 경우를 그린 것이다.</text>
+</svg>

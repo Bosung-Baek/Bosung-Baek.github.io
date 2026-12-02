@@ -76,8 +76,9 @@ papers:
     venue: "CVPR 2017"
     year: 2017
     threads: [vlm]
-    keywords: ["데이터셋", "추론 진단", "벤치마크"]
+    keywords: ["데이터셋", "추론 진단", "벤치마크", "VQA"]
     source: plan
+    key: "f66b0282"
   - id: R04
     short: "CLIP"
     title: "Learning Transferable Visual Models From Natural Language Supervision"

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="760" height="356" role="img" aria-label="CLEVR에서 이미지와 질문 한 쌍이 만들어지는 순서">
+  <rect width="760" height="356" fill="#ffffff"/>
+  <text x="16.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#1b46c9">장면 쪽</text>
+  <rect x="16.0" y="44.0" width="216.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="124.0" y="73.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">scene graph 뽑기</text>
+  <text x="124.0" y="93.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">물체 3~10개, 속성·위치 무작위</text>
+  <rect x="288.0" y="44.0" width="184.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="380.0" y="73.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">Blender 렌더링</text>
+  <text x="380.0" y="93.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">조명·카메라를 조금 흔듦</text>
+  <rect x="528.0" y="44.0" width="216.0" height="64.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="636.0" y="73.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">이미지</text>
+  <text x="636.0" y="93.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">모두 100,000장</text>
+  <path d="M232.0 76.0 L278.0 76.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M286.0 76.0 L278.0 72.0 L278.0 80.0 Z" fill="#6b7280"/>
+  <path d="M472.0 76.0 L518.0 76.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M526.0 76.0 L518.0 72.0 L518.0 80.0 Z" fill="#6b7280"/>
+  <text x="16.0" y="214.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#1b46c9">질문 쪽</text>
+  <rect x="16.0" y="228.0" width="136.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="84.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">family 선택</text>
+  <text x="84.0" y="277.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">90개 가운데 하나</text>
+  <rect x="164.0" y="228.0" width="136.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="232.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">빈칸 값 채우기</text>
+  <text x="232.0" y="277.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">깊이 우선 탐색</text>
+  <rect x="312.0" y="228.0" width="136.0" height="64.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="380.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">program 실행</text>
+  <text x="380.0" y="277.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">답을 계산</text>
+  <rect x="460.0" y="228.0" width="136.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="528.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">답 분포 맞추기</text>
+  <text x="528.0" y="277.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">rejection sampling</text>
+  <rect x="608.0" y="228.0" width="136.0" height="64.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="676.0" y="257.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#14161b">문장으로 쓰기</text>
+  <text x="676.0" y="277.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">텍스트 템플릿</text>
+  <path d="M152.0 260.0 L155.0 260.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M162.0 260.0 L155.0 256.5 L155.0 263.5 Z" fill="#6b7280"/>
+  <path d="M300.0 260.0 L303.0 260.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M310.0 260.0 L303.0 256.5 L303.0 263.5 Z" fill="#6b7280"/>
+  <path d="M448.0 260.0 L451.0 260.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M458.0 260.0 L451.0 256.5 L451.0 263.5 Z" fill="#6b7280"/>
+  <path d="M596.0 260.0 L599.0 260.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M606.0 260.0 L599.0 256.5 L599.0 263.5 Z" fill="#6b7280"/>
+  <path d="M124.0 108.0 L124.0 160.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M124.0 160.0 L380.0 160.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M232.0 160.0 L232.0 218.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M232.0 226.0 L236.0 218.0 L228.0 218.0 Z" fill="#1b46c9"/>
+  <path d="M380.0 160.0 L380.0 218.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M380.0 226.0 L384.0 218.0 L376.0 218.0 Z" fill="#1b46c9"/>
+  <text x="404.0" y="148.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">scene graph를 두 번 쓴다:</text>
+  <text x="404.0" y="168.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">후보를 미리 걸러 내고, 답을 계산한다</text>
+  <text x="232.0" y="316.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">ill-posed·degenerate가</text>
+  <text x="232.0" y="334.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">될 값은 여기서 제외</text>
+  <text x="528.0" y="316.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">family마다 답이</text>
+  <text x="528.0" y="334.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">대략 고르게 나오도록</text>
+  <text x="676.0" y="316.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">family당 평균 4개,</text>
+  <text x="676.0" y="334.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">동의어로 표현을 늘림</text>
+  <text x="84.0" y="316.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">program 템플릿</text>
+  <text x="84.0" y="334.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">하나를 고르는 일</text>
+</svg>
