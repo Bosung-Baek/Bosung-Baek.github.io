@@ -864,3 +864,6 @@ papers:
     keywords: ["VLA", "로봇 조작", "사전학습"]
     source: extra
     key: "298b9f36"
+    builds_on:
+      - {id: R01, state: confirmed, why: "바탕 모델 PaLI-X가 encoder-decoder Transformer이고, 행동 토큰도 언어 토큰처럼 하나씩 생성한다."}
+      - {id: R02, state: confirmed, why: "이미지를 ViT로 패치 토큰으로 바꿔 언어 모델에 넣는다."}

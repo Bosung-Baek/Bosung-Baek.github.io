@@ -31,22 +31,22 @@
   <path d="M109.0 228.0 L105.0 236.0 L113.0 236.0 Z" fill="#1b46c9"/>
   <text x="396.0" y="286.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1b46c9">움직인 뒤 새로 찍힌 이미지가 다음 입력이 된다 (폐루프, 55B는 1–3Hz · 5B는 약 5Hz)</text>
   <text x="24.0" y="332.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#14161b">정수 8개가 뜻하는 것 (3.2절)</text>
-  <rect x="24.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
-  <text x="66.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">위치 변위</text>
+  <rect x="24.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="66.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">종료 명령</text>
   <rect x="113.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
   <text x="155.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">위치 변위</text>
   <rect x="202.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
   <text x="244.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">위치 변위</text>
   <rect x="291.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
-  <text x="333.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">회전 변위</text>
+  <text x="333.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">위치 변위</text>
   <rect x="380.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
   <text x="422.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">회전 변위</text>
   <rect x="469.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
   <text x="511.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">회전 변위</text>
-  <rect x="558.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
-  <text x="600.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">그리퍼 벌림</text>
-  <rect x="647.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
-  <text x="689.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">종료 명령</text>
+  <rect x="558.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="600.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">회전 변위</text>
+  <rect x="647.0" y="346.0" width="85.0" height="46.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="689.5" y="373.7" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#14161b">그리퍼 벌림</text>
   <text x="24.0" y="418.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">끝 장치(end-effector)의 6-DoF 변위와 그리퍼, 종료. 종료를 뺀 각 차원은 256구간으로</text>
-  <text x="24.0" y="438.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">균등하게 나눈 구간 번호다. 절대 좌표가 아니라 &#x27;얼마나 움직일지&#x27;다. 칸의 순서는 설명용이다.</text>
+  <text x="24.0" y="438.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">균등하게 나눈 구간 번호다. 절대 좌표가 아니라 &#x27;얼마나 움직일지&#x27;다. 칸의 순서는 논문의 순서다.</text>
 </svg>
