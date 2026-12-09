@@ -450,6 +450,8 @@ papers:
     threads: [action]
     keywords: ["VLA", "로봇 조작"]
     source: plan
+    builds_on:
+      - {id: X-298b9f36, state: expected, why: "행동을 구간화해 언어 모델의 토큰으로 내고 VLM 자체를 로봇 정책으로 쓰는 방식을 이어받을 것으로 보인다."}
   - id: R49
     short: "DDPM"
     title: "Denoising Diffusion Probabilistic Models"
@@ -853,3 +855,12 @@ papers:
     keywords: ["지식 증류", "점 구름", "자율주행"]
     source: seminar
     key: "7be40d19"
+  - id: X-298b9f36
+    short: "RT-2"
+    title: "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
+    venue: "CoRL 2023"
+    year: 2023
+    threads: [action, vlm]
+    keywords: ["VLA", "로봇 조작", "사전학습"]
+    source: extra
+    key: "298b9f36"

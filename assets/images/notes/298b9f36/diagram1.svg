@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" height="452" role="img" aria-label="사전학습 모델을 로봇 정책의 어디에 쓰는지 비교: 지시 인코더, 상위 계획, 별도 인식 모듈, RT-2">
+  <rect width="760" height="452" fill="#ffffff"/>
+  <text x="24.0" y="30.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#14161b">사전학습 모델을 로봇 정책의 어디에 쓰는가</text>
+  <text x="24.0" y="52.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">위 세 줄은 논문이 든 기존 방식, 맨 아래가 RT-2다.</text>
+  <text x="24.0" y="106.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#14161b">지시 인코더로만</text>
+  <text x="24.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">RT-1 등 (2절)</text>
+  <rect x="196.0" y="76.0" width="226.0" height="68.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="309.0" y="107.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">언어 모델</text>
+  <text x="309.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">지시를 벡터로 바꿈</text>
+  <path d="M422.0 110.0 L450.0 110.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M458.0 110.0 L450.0 106.0 L450.0 114.0 Z" fill="#6b7280"/>
+  <rect x="458.0" y="76.0" width="196.0" height="68.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="556.0" y="107.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">로봇 정책</text>
+  <text x="556.0" y="127.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">로봇 데이터로 학습</text>
+  <path d="M654.0 110.0 L682.0 110.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M690.0 110.0 L682.0 106.0 L682.0 114.0 Z" fill="#6b7280"/>
+  <text x="718.0" y="115.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">행동</text>
+  <text x="24.0" y="194.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#14161b">상위 계획만</text>
+  <text x="24.0" y="215.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">1절이 비판하는 방식</text>
+  <rect x="196.0" y="164.0" width="226.0" height="68.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="309.0" y="195.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">LLM · VLM</text>
+  <text x="309.0" y="215.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">명령을 pick, place로 쪼갬</text>
+  <path d="M422.0 198.0 L450.0 198.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M458.0 198.0 L450.0 194.0 L450.0 202.0 Z" fill="#6b7280"/>
+  <rect x="458.0" y="164.0" width="196.0" height="68.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="556.0" y="195.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">저수준 제어기</text>
+  <text x="556.0" y="215.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">웹 지식을 받지 못함</text>
+  <path d="M654.0 198.0 L682.0 198.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M690.0 198.0 L682.0 194.0 L682.0 202.0 Z" fill="#6b7280"/>
+  <text x="718.0" y="203.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">행동</text>
+  <text x="24.0" y="282.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#14161b">별도 인식 모듈</text>
+  <text x="24.0" y="303.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">MOO (부록 C)</text>
+  <rect x="196.0" y="252.0" width="226.0" height="68.0" rx="8" fill="#f5f5f1" stroke="#c9cbc4" stroke-width="1.5"/>
+  <text x="309.0" y="283.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">VLM</text>
+  <text x="309.0" y="303.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">대상 물체를 픽셀로 표시</text>
+  <path d="M422.0 286.0 L450.0 286.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M458.0 286.0 L450.0 282.0 L450.0 290.0 Z" fill="#6b7280"/>
+  <rect x="458.0" y="252.0" width="196.0" height="68.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="556.0" y="283.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14161b">로봇 정책</text>
+  <text x="556.0" y="303.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#444b59">VLM 표현은 쓰지 않음</text>
+  <path d="M654.0 286.0 L682.0 286.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M690.0 286.0 L682.0 282.0 L682.0 290.0 Z" fill="#6b7280"/>
+  <text x="718.0" y="291.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#14161b">행동</text>
+  <path d="M24.0 334.0 L736.0 334.0" stroke="#c9cbc4" stroke-width="1" fill="none"/>
+  <text x="24.0" y="382.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#1b46c9">RT-2</text>
+  <text x="24.0" y="403.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#444b59">2절 끝, 3.2절</text>
+  <rect x="196.0" y="352.0" width="458.0" height="68.0" rx="8" fill="#1b46c9" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="425.0" y="383.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">VLM 가중치 전체가 정책</text>
+  <text x="425.0" y="403.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#dbe4ff">이미지 + 지시 → 행동 토큰. 행동 전용 층이 없다</text>
+  <path d="M654.0 386.0 L682.0 386.0" stroke="#1b46c9" stroke-width="1.5" fill="none"/>
+  <path d="M690.0 386.0 L682.0 382.0 L682.0 390.0 Z" fill="#1b46c9"/>
+  <text x="718.0" y="391.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1b46c9">행동</text>
+</svg>
