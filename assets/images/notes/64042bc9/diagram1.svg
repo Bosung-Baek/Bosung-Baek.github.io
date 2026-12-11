@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect x="0" y="0" width="760" height="410" fill="#ffffff"/>
+
+  <!-- 1. 화면 -> CTU -->
+  <text x="95" y="30" font-size="15" font-weight="700" fill="#1b46c9" text-anchor="middle">① 화면 → CTU</text>
+  <rect x="20" y="80" width="150" height="90" fill="#ffffff" stroke="#14161b" stroke-width="2"/>
+  <rect x="80" y="110" width="30" height="30" fill="#edf1fd" stroke="#1b46c9" stroke-width="2"/>
+  <path d="M50 80 V170 M80 80 V170 M110 80 V170 M140 80 V170 M20 110 H170 M20 140 H170" stroke="#6b7280" stroke-width="1" fill="none"/>
+  <rect x="80" y="110" width="30" height="30" fill="none" stroke="#1b46c9" stroke-width="2.5"/>
+  <text x="95" y="235" font-size="13" fill="#14161b" text-anchor="middle">같은 크기 L×L 격자</text>
+  <text x="95" y="255" font-size="13" fill="#444b59" text-anchor="middle">L = 16, 32, 64</text>
+  <text x="95" y="275" font-size="13" fill="#444b59" text-anchor="middle">SPS에 한 번 적는다</text>
+
+  <path d="M178 125 H192" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M192 119 L202 125 L192 131 Z" fill="#6b7280"/>
+
+  <!-- 2. CTU -> CB -->
+  <text x="285" y="30" font-size="15" font-weight="700" fill="#1b46c9" text-anchor="middle">② CTU → CB</text>
+  <rect x="210" y="50" width="150" height="150" fill="#ffffff" stroke="#1b46c9" stroke-width="2.5"/>
+  <rect x="285" y="87.5" width="37.5" height="37.5" fill="#edf1fd" stroke="none"/>
+  <path d="M285 50 V200 M210 125 H360" stroke="#14161b" stroke-width="2" fill="none"/>
+  <path d="M322.5 50 V125 M285 87.5 H360" stroke="#14161b" stroke-width="1.5" fill="none"/>
+  <path d="M341.25 50 V87.5 M322.5 68.75 H360" stroke="#14161b" stroke-width="1" fill="none"/>
+  <path d="M322.5 125 V200 M285 162.5 H360" stroke="#14161b" stroke-width="1.5" fill="none"/>
+  <rect x="285" y="87.5" width="37.5" height="37.5" fill="none" stroke="#1b46c9" stroke-width="2.5"/>
+  <text x="247" y="93" font-size="14" fill="#14161b" text-anchor="middle">32</text>
+  <text x="247" y="168" font-size="14" fill="#14161b" text-anchor="middle">32</text>
+  <text x="304" y="74" font-size="13" fill="#14161b" text-anchor="middle">16</text>
+  <text x="304" y="111" font-size="13" font-weight="700" fill="#1b46c9" text-anchor="middle">16</text>
+  <text x="341" y="111" font-size="13" fill="#14161b" text-anchor="middle">16</text>
+  <text x="304" y="148" font-size="13" fill="#14161b" text-anchor="middle">16</text>
+  <text x="285" y="235" font-size="13" fill="#14161b" text-anchor="middle">4분할 트리로 쪼갠다</text>
+  <text x="285" y="255" font-size="13" fill="#444b59" text-anchor="middle">영역마다 크기가 다르다</text>
+  <text x="285" y="275" font-size="13" fill="#444b59" text-anchor="middle">intra·inter를 여기서 정함</text>
+
+  <path d="M368 125 H382" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M382 119 L392 125 L382 131 Z" fill="#6b7280"/>
+
+  <!-- 3. CB -> PB -->
+  <text x="475" y="30" font-size="15" font-weight="700" fill="#1b46c9" text-anchor="middle">③ CB → PB</text>
+  <rect x="400" y="50" width="150" height="150" fill="#edf1fd" stroke="#1b46c9" stroke-width="2.5"/>
+  <path d="M437.5 50 V200" stroke="#14161b" stroke-width="2" fill="none"/>
+  <text x="419" y="130" font-size="13" fill="#14161b" text-anchor="middle">PB</text>
+  <text x="494" y="121" font-size="14" fill="#14161b" text-anchor="middle">PB</text>
+  <text x="494" y="141" font-size="13" fill="#444b59" text-anchor="middle">12×16</text>
+  <text x="475" y="235" font-size="13" fill="#14161b" text-anchor="middle">예측하는 단위</text>
+  <text x="475" y="255" font-size="13" fill="#444b59" text-anchor="middle">PB마다 MV 1~2개</text>
+  <text x="475" y="275" font-size="13" fill="#444b59" text-anchor="middle">예: 4×16 + 12×16 (AMP)</text>
+
+  <!-- 4. CB -> TB -->
+  <text x="665" y="30" font-size="15" font-weight="700" fill="#1b46c9" text-anchor="middle">④ CB → TB</text>
+  <rect x="590" y="50" width="150" height="150" fill="#ffffff" stroke="#1b46c9" stroke-width="2.5"/>
+  <rect x="590" y="50" width="75" height="75" fill="#edf1fd" stroke="none"/>
+  <path d="M627.5 50 V200" stroke="#9aa1ad" stroke-width="2" fill="none"/>
+  <path d="M665 50 V200 M590 125 H740" stroke="#14161b" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <path d="M702.5 50 V125 M665 87.5 H740" stroke="#14161b" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+  <rect x="590" y="50" width="150" height="150" fill="none" stroke="#1b46c9" stroke-width="2.5"/>
+  <text x="646" y="80" font-size="13" fill="#14161b" text-anchor="middle">TB</text>
+  <text x="646" y="98" font-size="13" fill="#444b59" text-anchor="middle">8×8</text>
+  <text x="702" y="168" font-size="13" fill="#444b59" text-anchor="middle">8×8</text>
+  <text x="665" y="235" font-size="13" fill="#14161b" text-anchor="middle">잔차를 변환하는 단위</text>
+  <text x="665" y="255" font-size="13" fill="#444b59" text-anchor="middle">4×4부터 32×32까지</text>
+  <text x="665" y="275" font-size="13" fill="#444b59" text-anchor="middle">PB 경계를 넘을 수 있다</text>
+
+  <!-- 3과 4는 같은 CB에서 따로 갈라진다 -->
+  <path d="M475 208 V214 H665 V208" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+
+  <!-- Unit과 Block -->
+  <rect x="20" y="300" width="720" height="92" rx="6" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="36" y="325" font-size="14" font-weight="700" fill="#14161b">Unit = 휘도 Block 1개 + 색차 Block 2개 + 문법 요소</text>
+  <text x="36" y="349" font-size="13" fill="#14161b">예: L = 64인 CTU = 휘도 CTB 64×64 + 색차 CTB 32×32 두 개 + 문법 요소. CU·PU·TU도 같다.</text>
+  <text x="36" y="373" font-size="13" fill="#444b59">③과 ④는 같은 CB에서 따로 갈라지는 두 분할이다. 분할 위치는 설명용 예시, 크기 규칙만 논문 내용.</text>
+</svg>
