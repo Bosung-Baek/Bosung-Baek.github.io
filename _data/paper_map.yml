@@ -85,16 +85,21 @@ papers:
     venue: "ICML 2021"
     year: 2021
     threads: [vlm]
-    keywords: ["대조 학습", "사전학습", "VLM"]
+    keywords: ["대조 학습", "사전학습", "VLM", "zero-shot"]
     source: plan
+    key: "f32c1e07"
+    builds_on:
+      - {id: R01, state: confirmed, why: "텍스트 인코더가 Transformer이고, 디코더용이던 masked self-attention을 써서 맨 끝 [EOS] 위치의 출력을 문장 표현으로 삼는다."}
+      - {id: R02, state: confirmed, why: "이미지 인코더의 한 계열로 ViT를 거의 그대로 쓰고, 큰 데이터에서 ViT가 합성곱 신경망보다 연산 효율이 좋다는 결과를 다시 확인한다."}
   - id: R05
     short: "HEVC 개요"
     title: "Overview of the High Efficiency Video Coding (HEVC) Standard"
     venue: "IEEE Transactions on Circuits and Systems for Video Technology 2012"
     year: 2012
     threads: [codec]
-    keywords: ["영상 코덱"]
+    keywords: ["영상 코덱", "블록 분할", "병렬 처리"]
     source: plan
+    key: "64042bc9"
   - id: R06
     short: "학습 기반 영상 압축의 기초"
     title: "End-to-end Optimized Image Compression"
@@ -153,6 +158,8 @@ papers:
     threads: [vlm]
     keywords: ["VLM", "지시 튜닝"]
     source: plan
+    builds_on:
+      - {id: R04, state: expected, why: "CLIP으로 학습한 비전 인코더의 이미지 표현을 언어 모델의 입력으로 쓸 것으로 보인다."}
   - id: R13
     short: "CoViAR"
     title: "Compressed Video Action Recognition"
@@ -161,6 +168,8 @@ papers:
     threads: [codec]
     keywords: ["압축 영역 입력", "영상 코덱", "영상 이해"]
     source: plan
+    builds_on:
+      - {id: R05, state: expected, why: "코덱이 비트스트림에 담는 움직임 벡터와 잔차를 복원 화면 대신 입력으로 쓸 것으로 보인다."}
   - id: R14
     short: "TimeSformer"
     title: "Is Space-Time Attention All You Need for Video Understanding?"
@@ -816,7 +825,7 @@ papers:
     builds_on:
       - {id: R01, state: confirmed, why: "이미지·텍스트 인코더가 Transformer이고, 검출기의 fusion encoder와 디코더가 cross-attention으로 프롬프트와 이미지를 잇는다."}
       - {id: R02, state: confirmed, why: "비전 인코더가 패치 14의 단일 스케일 ViT이고, 1008 해상도 입력을 대부분의 층에서 windowed attention으로 처리한다."}
-      - {id: R04, state: expected, why: "이미지와 텍스트를 대조 학습으로 정렬한 인코더를 바탕으로 쓴다."}
+      - {id: R04, state: confirmed, why: "이미지와 텍스트를 대조 학습으로 정렬한 인코더를 바탕으로 쓴다."}
   - id: X01
     short: "Frequency Attention KD"
     title: "Frequency Attention for Knowledge Distillation"

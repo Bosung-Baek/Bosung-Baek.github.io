@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-label="CLIP 학습 한 단계의 텐서 크기 변화와 대칭 손실">
+  <rect width="760" height="500" fill="#ffffff"/>
+  <text x="20" y="30" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" fill="#14161b" text-anchor="start" font-weight="700">학습 한 단계: 짝 n개짜리 배치가 [n, n] 점수 행렬이 되기까지</text>
+  <rect x="20" y="52" width="100" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="70.0" y="76" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">이미지 묶음</text>
+  <text x="70.0" y="95" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">I [n, h, w, c]</text>
+  <path d="M120 80 L132 80" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M140 80 L132 76 L132 84 Z" fill="#6b7280"/>
+  <rect x="140" y="52" width="156" height="56" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="218.0" y="76" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="700">이미지 인코더</text>
+  <text x="218.0" y="95" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">ResNet 또는 ViT</text>
+  <path d="M296 80 L308 80" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M316 80 L308 76 L308 84 Z" fill="#6b7280"/>
+  <rect x="316" y="52" width="92" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="362.0" y="76" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">I_f</text>
+  <text x="362.0" y="95" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">[n, d_i]</text>
+  <path d="M408 80 L420 80" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M428 80 L420 76 L420 84 Z" fill="#6b7280"/>
+  <rect x="428" y="52" width="148" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="502.0" y="76" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">선형 투영 W_i</text>
+  <text x="502.0" y="95" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">L2 정규화</text>
+  <path d="M576 80 L588 80" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M596 80 L588 76 L588 84 Z" fill="#6b7280"/>
+  <rect x="596" y="52" width="112" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="652.0" y="76" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">I_e</text>
+  <text x="652.0" y="95" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">[n, d_e]</text>
+  <rect x="20" y="128" width="100" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="70.0" y="152" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">텍스트 묶음</text>
+  <text x="70.0" y="171" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">T [n, l]</text>
+  <path d="M120 156 L132 156" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M140 156 L132 152 L132 160 Z" fill="#6b7280"/>
+  <rect x="140" y="128" width="156" height="56" rx="8" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="218.0" y="152" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="700">텍스트 인코더</text>
+  <text x="218.0" y="171" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">CBOW 또는 Transformer</text>
+  <path d="M296 156 L308 156" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M316 156 L308 152 L308 160 Z" fill="#6b7280"/>
+  <rect x="316" y="128" width="92" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="362.0" y="152" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">T_f</text>
+  <text x="362.0" y="171" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">[n, d_t]</text>
+  <path d="M408 156 L420 156" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M428 156 L420 152 L420 160 Z" fill="#6b7280"/>
+  <rect x="428" y="128" width="148" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="502.0" y="152" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">선형 투영 W_t</text>
+  <text x="502.0" y="171" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">L2 정규화</text>
+  <path d="M576 156 L588 156" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M596 156 L588 152 L588 160 Z" fill="#6b7280"/>
+  <rect x="596" y="128" width="112" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="652.0" y="152" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">T_e</text>
+  <text x="652.0" y="171" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">[n, d_e]</text>
+  <path d="M708 80 L732 80 L732 232" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M708 156 L732 156" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M732 232 L568 232" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M560 232 L568 228 L568 236 Z" fill="#6b7280"/>
+  <text x="392" y="237" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#14161b" text-anchor="middle" font-weight="700">logits = I_e · T_eᵀ × exp(t),  크기 [n, n]</text>
+  <text x="308.0" y="276" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">T_1</text>
+  <text x="364.0" y="276" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">T_2</text>
+  <text x="420.0" y="276" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">…</text>
+  <text x="476.0" y="276" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">T_n</text>
+  <text x="270" y="311.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="end" font-weight="400">I_1</text>
+  <rect x="280" y="286" width="56" height="40" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="308.0" y="311.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#1b46c9" text-anchor="middle" font-weight="700">맞는 짝</text>
+  <rect x="336" y="286" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="392" y="286" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="448" y="286" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="270" y="351.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="end" font-weight="400">I_2</text>
+  <rect x="280" y="326" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="336" y="326" width="56" height="40" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="364.0" y="351.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#1b46c9" text-anchor="middle" font-weight="700">맞는 짝</text>
+  <rect x="392" y="326" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="448" y="326" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="270" y="391.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="end" font-weight="400">…</text>
+  <rect x="280" y="366" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="336" y="366" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="392" y="366" width="56" height="40" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="420.0" y="391.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#1b46c9" text-anchor="middle" font-weight="700">맞는 짝</text>
+  <rect x="448" y="366" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="270" y="431.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="end" font-weight="400">I_n</text>
+  <rect x="280" y="406" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="336" y="406" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="392" y="406" width="56" height="40" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <rect x="448" y="406" width="56" height="40" fill="#edf1fd" stroke="#1b46c9" stroke-width="1.5"/>
+  <text x="476.0" y="431.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#1b46c9" text-anchor="middle" font-weight="700">맞는 짝</text>
+  <text x="20" y="330" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#14161b" text-anchor="start" font-weight="700">행마다 cross-entropy</text>
+  <text x="20" y="352" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="start" font-weight="400">이미지 하나에 대해</text>
+  <text x="20" y="371" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="start" font-weight="400">텍스트 n개 중 짝을 고른다</text>
+  <text x="740" y="330" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#14161b" text-anchor="end" font-weight="700">열마다 cross-entropy</text>
+  <text x="740" y="352" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="end" font-weight="400">텍스트 하나에 대해</text>
+  <text x="740" y="371" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="end" font-weight="400">이미지 n개 중 짝을 고른다</text>
+  <path d="M392 452 L392 468" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <text x="392" y="490" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#14161b" text-anchor="middle" font-weight="700">loss = 두 cross-entropy의 평균  ·  맞는 짝 n개, 틀린 짝 n² − n개</text>
+</svg>

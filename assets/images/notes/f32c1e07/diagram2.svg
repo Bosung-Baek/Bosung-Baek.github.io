@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="760" height="356" role="img" aria-label="마스크가 없는 ViT와 masked self-attention을 쓰는 CLIP 텍스트 인코더에서 각 위치가 볼 수 있는 범위">
+  <rect width="760" height="356" fill="#ffffff"/>
+  <text x="20" y="32" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" fill="#14161b" text-anchor="start" font-weight="700">ViT 인코더: 마스크 없음</text>
+  <text x="220" y="62" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">정보를 가져오는 위치</text>
+  <text x="130.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">[class]</text>
+  <text x="190.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">패치 1</text>
+  <text x="250.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">패치 2</text>
+  <text x="310.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">패치 3</text>
+  <text x="90" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">[class]</text>
+  <rect x="100" y="96" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="130.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="160" y="96" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="190.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="220" y="96" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="250.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="280" y="96" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="310.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <text x="90" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">패치 1</text>
+  <rect x="100" y="130" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="130.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="160" y="130" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="190.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="220" y="130" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="250.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="280" y="130" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="310.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <text x="90" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">패치 2</text>
+  <rect x="100" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="130.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="160" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="190.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="220" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="250.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="280" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="310.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <text x="90" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">패치 3</text>
+  <rect x="100" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="130.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="160" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="190.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="220" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="250.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="280" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="310.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="97" y="93" width="246" height="40" rx="4" fill="none" stroke="#1b46c9" stroke-width="2.5"/>
+  <text x="20" y="268" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="start" font-weight="400">모든 위치가 전체를 본다.</text>
+  <text x="20" y="290" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#1b46c9" text-anchor="start" font-weight="700">맨 앞 [class]의 출력이 이미지 표현</text>
+  <text x="400" y="32" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="15" fill="#14161b" text-anchor="start" font-weight="700">CLIP 텍스트 인코더: masked self-attention</text>
+  <text x="600" y="62" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="middle" font-weight="400">정보를 가져오는 위치</text>
+  <text x="510.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">[SOS]</text>
+  <text x="570.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">a</text>
+  <text x="630.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">dog</text>
+  <text x="690.0" y="86" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">[EOS]</text>
+  <text x="470" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">[SOS]</text>
+  <rect x="480" y="96" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="510.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="540" y="96" width="60" height="34" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="570.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a909c" text-anchor="middle" font-weight="400">가림</text>
+  <rect x="600" y="96" width="60" height="34" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="630.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a909c" text-anchor="middle" font-weight="400">가림</text>
+  <rect x="660" y="96" width="60" height="34" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="690.0" y="118.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a909c" text-anchor="middle" font-weight="400">가림</text>
+  <text x="470" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">a</text>
+  <rect x="480" y="130" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="510.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="540" y="130" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="570.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="600" y="130" width="60" height="34" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="630.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a909c" text-anchor="middle" font-weight="400">가림</text>
+  <rect x="660" y="130" width="60" height="34" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="690.0" y="152.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a909c" text-anchor="middle" font-weight="400">가림</text>
+  <text x="470" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">dog</text>
+  <rect x="480" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="510.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="540" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="570.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="600" y="164" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="630.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="660" y="164" width="60" height="34" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <text x="690.0" y="186.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#8a909c" text-anchor="middle" font-weight="400">가림</text>
+  <text x="470" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="end" font-weight="400">[EOS]</text>
+  <rect x="480" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="510.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="540" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="570.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="600" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="630.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="660" y="198" width="60" height="34" fill="#edf1fd" stroke="#6b7280" stroke-width="1"/>
+  <text x="690.0" y="220.0" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#14161b" text-anchor="middle" font-weight="400">본다</text>
+  <rect x="477" y="195" width="246" height="40" rx="4" fill="none" stroke="#1b46c9" stroke-width="2.5"/>
+  <text x="400" y="268" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="start" font-weight="400">각 위치는 자기와 앞쪽만 본다.</text>
+  <text x="400" y="290" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#1b46c9" text-anchor="start" font-weight="700">맨 끝 [EOS]의 출력이 텍스트 표현</text>
+  <text x="20" y="340" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13" fill="#444b59" text-anchor="start" font-weight="400">행은 출력 위치, 열은 그 위치가 attention으로 정보를 가져올 수 있는 위치다.</text>
+</svg>
